@@ -1,0 +1,847 @@
+{
+  "date_beijing": "2026-12-25",
+  "generated_at_beijing": "2026-12-25 14:43",
+  "window_hours": 24,
+  "window_start_beijing": "2026-12-24 14:43",
+  "total": 45,
+  "counts": {
+    "open_source": 15,
+    "news": 23,
+    "model": 7
+  },
+  "source_status": [
+    {
+      "source": "OpenAI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hugging Face 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "NVIDIA 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Hacker News",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "source": "GitHub",
+      "ok": true,
+      "count": 15
+    },
+    {
+      "source": "Hugging Face",
+      "ok": true,
+      "count": 7
+    }
+  ],
+  "items": [
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "published_at": "2026-12-24 20:09",
+      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "topics": [],
+      "metrics": {
+        "stars": 2608,
+        "forks": 443
+      },
+      "heat_score": 10.0,
+      "practical_score": 4.8,
+      "total_score": 7.66
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "discussion_url": "https://news.ycombinator.com/item?id=51036170",
+      "published_at": "2026-12-24 19:33",
+      "summary": "",
+      "metrics": {
+        "points": 1164,
+        "comments": 714
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.9,
+      "total_score": 7.25
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+      "published_at": "2026-12-25 04:02",
+      "summary": "",
+      "metrics": {
+        "points": 477,
+        "comments": 208
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Abomination81/magic-scraper",
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "published_at": "2026-12-25 06:23",
+      "summary": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "csv",
+        "data-extraction",
+        "json",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "metrics": {
+        "stars": 172,
+        "forks": 22
+      },
+      "heat_score": 8.1,
+      "practical_score": 4.8,
+      "total_score": 6.62
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "discussion_url": "https://news.ycombinator.com/item?id=51039208",
+      "published_at": "2026-12-24 23:58",
+      "summary": "",
+      "metrics": {
+        "points": 126,
+        "comments": 124
+      },
+      "heat_score": 8.9,
+      "practical_score": 3.0,
+      "total_score": 6.25
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "vixhal-baraiya/microgpt-blood",
+      "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "published_at": "2026-12-24 22:17",
+      "summary": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "language": "",
+      "topics": [
+        "artificial-intelligence",
+        "blood-lang",
+        "deep-learning",
+        "gpt",
+        "llm",
+        "machine-learning"
+      ],
+      "metrics": {
+        "stars": 73,
+        "forks": 9
+      },
+      "heat_score": 6.9,
+      "practical_score": 4.8,
+      "total_score": 5.96
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Barrierpacut/vibe-audit",
+      "url": "https://github.com/Barrierpacut/vibe-audit",
+      "published_at": "2026-12-25 02:01",
+      "summary": "Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor & Codex. Single binary, zero Docker, SQLite cache.",
+      "language": "Shell",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "appsec",
+        "claude-code",
+        "cli",
+        "code-review"
+      ],
+      "metrics": {
+        "stars": 101,
+        "forks": 0
+      },
+      "heat_score": 7.4,
+      "practical_score": 3.9,
+      "total_score": 5.83
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "discussion_url": "https://news.ycombinator.com/item?id=51043481",
+      "published_at": "2026-12-25 06:16",
+      "summary": "",
+      "metrics": {
+        "points": 102,
+        "comments": 34
+      },
+      "heat_score": 8.0,
+      "practical_score": 3.0,
+      "total_score": 5.75
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "published_at": "2026-12-25 11:44",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 6.7,
+      "total_score": 5.66
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51038697",
+      "published_at": "2026-12-24 23:18",
+      "summary": "",
+      "metrics": {
+        "points": 49,
+        "comments": 50
+      },
+      "heat_score": 7.7,
+      "practical_score": 3.0,
+      "total_score": 5.59
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "AgentlyLabs/OpenFactory",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "published_at": "2026-12-24 23:28",
+      "summary": "The open standard for building software with AI agents. It defines what a software factory is, tests your project against it and sets yours up, and everything on top is yours to change.",
+      "language": "JavaScript",
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ],
+      "metrics": {
+        "stars": 60,
+        "forks": 4
+      },
+      "heat_score": 6.7,
+      "practical_score": 3.9,
+      "total_score": 5.44
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51040212",
+      "published_at": "2026-12-25 01:17",
+      "summary": "",
+      "metrics": {
+        "points": 66,
+        "comments": 20
+      },
+      "heat_score": 7.3,
+      "practical_score": 3.0,
+      "total_score": 5.37
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51041330",
+      "published_at": "2026-12-25 02:55",
+      "summary": "",
+      "metrics": {
+        "points": 50,
+        "comments": 24
+      },
+      "heat_score": 7.2,
+      "practical_score": 3.0,
+      "total_score": 5.31
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "published_at": "2026-12-24 17:07",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 5.8,
+      "total_score": 5.25
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "EynaExp/reva",
+      "url": "https://github.com/EynaExp/reva",
+      "published_at": "2026-12-25 06:15",
+      "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
+      "language": "JavaScript",
+      "topics": [
+        "ai",
+        "binary-analysis",
+        "docker",
+        "ghidra",
+        "mcp",
+        "radare2"
+      ],
+      "metrics": {
+        "stars": 20,
+        "forks": 2
+      },
+      "heat_score": 5.2,
+      "practical_score": 4.8,
+      "total_score": 5.02
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "discussion_url": "https://news.ycombinator.com/item?id=51034514",
+      "published_at": "2026-12-24 15:32",
+      "summary": "",
+      "metrics": {
+        "points": 39,
+        "comments": 10
+      },
+      "heat_score": 6.5,
+      "practical_score": 3.0,
+      "total_score": 4.93
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "sandie6291/opencursor-ai-coding-agent",
+      "url": "https://github.com/sandie6291/opencursor-ai-coding-agent",
+      "published_at": "2026-12-25 02:54",
+      "summary": "OpenCursor AI Coding Agent is an open-source, Cursor-inspired coding assistant that combines codebase indexing, multi-file editing, and autonomous task execution with pluggable LLM backends. Software developers and tinkerers use it to refactor repositories, generate features, and run AI-assisted wor",
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "ai",
+        "code",
+        "coder",
+        "cursor",
+        "extension"
+      ],
+      "metrics": {
+        "stars": 18,
+        "forks": 0
+      },
+      "heat_score": 5.0,
+      "practical_score": 4.8,
+      "total_score": 4.91
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "worstchan/WavTTS",
+      "url": "https://huggingface.co/worstchan/WavTTS",
+      "published_at": "2026-12-25 14:30",
+      "summary": "pipeline: text-to-speech",
+      "metrics": {
+        "likes": 17,
+        "downloads": 75
+      },
+      "heat_score": 6.4,
+      "practical_score": 3.0,
+      "total_score": 4.87
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "gkpacker/skills",
+      "url": "https://github.com/gkpacker/skills",
+      "published_at": "2026-12-25 02:17",
+      "summary": "Audit, product and engineering skills for coding agents. Works with any stack, with extras for Elixir and Phoenix",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 28,
+        "forks": 4
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.9,
+      "total_score": 4.83
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Xylolabs/Hy4-flash-GGUF",
+      "url": "https://huggingface.co/Xylolabs/Hy4-flash-GGUF",
+      "published_at": "2026-12-25 14:41",
+      "summary": "pipeline: image-text-to-text",
+      "metrics": {
+        "likes": 10,
+        "downloads": 126833
+      },
+      "heat_score": 6.3,
+      "practical_score": 3.0,
+      "total_score": 4.82
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Hajimi0721owo/HachiPet",
+      "url": "https://github.com/Hajimi0721owo/HachiPet",
+      "published_at": "2026-12-24 16:00",
+      "summary": "哈基米桌宠 · 原版与糖猫玩偶，陪你等 AI 干活。macOS / Windows",
+      "language": "C#",
+      "topics": [
+        "ai-agents",
+        "anime",
+        "claude-code",
+        "codex",
+        "desktop-pet",
+        "hajimi"
+      ],
+      "metrics": {
+        "stars": 43,
+        "forks": 4
+      },
+      "heat_score": 6.2,
+      "practical_score": 3.0,
+      "total_score": 4.76
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "ESRHENG/ai-ugc-realism-skill",
+      "url": "https://github.com/ESRHENG/ai-ugc-realism-skill",
+      "published_at": "2026-12-25 00:54",
+      "summary": "Agent skill for photorealistic phone-shot UGC-style AI video: six realism rules, character sheet, product references, ten-block prompt structure.",
+      "language": "",
+      "topics": [
+        "agent-skill",
+        "ai-video",
+        "muse",
+        "prompt-engineering",
+        "ugc",
+        "video-generation"
+      ],
+      "metrics": {
+        "stars": 22,
+        "forks": 5
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.9,
+      "total_score": 4.67
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Neeeophytee/last-1-year",
+      "url": "https://github.com/Neeeophytee/last-1-year",
+      "published_at": "2026-12-24 21:30",
+      "summary": "13 AI agent skills to review your year using selected calendars, notes, emails, commits and conversations. Discover overlooked achievements, recurring patterns and how your thinking evolved.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "annual-review",
+        "claude",
+        "claude-code",
+        "claude-skills"
+      ],
+      "metrics": {
+        "stars": 20,
+        "forks": 0
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.9,
+      "total_score": 4.62
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+      "url": "https://cassidoo.co/post/pre-llm-world-survey/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51039867",
+      "published_at": "2026-12-25 00:48",
+      "summary": "",
+      "metrics": {
+        "points": 16,
+        "comments": 10
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "bladewood723/sparx-maths-solver",
+      "url": "https://github.com/bladewood723/sparx-maths-solver",
+      "published_at": "2026-12-25 02:08",
+      "summary": "Sparx Maths Solver is a homework-assistance utility that uses OCR, AI step-by-step reasoning, or browser automation to parse and solve problems on the Sparx Maths learning platform. Students and parents use it to verify answers, review worked solutions, and work through assigned math tasks faster.",
+      "language": "Go",
+      "topics": [
+        "auto-bookwork",
+        "autobookwork",
+        "azalea",
+        "bookwork",
+        "bookwork-bypass",
+        "boookwork-code"
+      ],
+      "metrics": {
+        "stars": 32,
+        "forks": 0
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "grod220/genealogy-harness",
+      "url": "https://github.com/grod220/genealogy-harness",
+      "published_at": "2026-12-24 21:32",
+      "summary": "Evidence-first AI genealogy research harness and offline Family Ledger site engine",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 31,
+        "forks": 3
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "Claude Code之父自曝已告别命令行",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "published_at": "2026-12-24 15:39",
+      "summary": "95%任务在云端运行",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.0,
+      "total_score": 4.44
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "published_at": "2026-12-24 14:45",
+      "summary": "",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.0,
+      "total_score": 4.44
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "FourthArcheteer/base_korea_2611",
+      "url": "https://huggingface.co/FourthArcheteer/base_korea_2611",
+      "published_at": "2026-12-25 14:37",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 11,
+        "downloads": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+      "discussion_url": "https://news.ycombinator.com/item?id=51036067",
+      "published_at": "2026-12-24 19:16",
+      "summary": "",
+      "metrics": {
+        "points": 19,
+        "comments": 5
+      },
+      "heat_score": 5.5,
+      "practical_score": 3.0,
+      "total_score": 4.38
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "mkenfenheuer/qwen2.5-3b-homeassistant-GGUF",
+      "url": "https://huggingface.co/mkenfenheuer/qwen2.5-3b-homeassistant-GGUF",
+      "published_at": "2026-12-25 14:43",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 5,
+        "downloads": 2508
+      },
+      "heat_score": 5.5,
+      "practical_score": 3.0,
+      "total_score": 4.38
+    },
+    {
+      "category": "news",
+      "source": "TechCrunch AI",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-25 06:32",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 4.8,
+      "total_score": 4.36
+    },
+    {
+      "category": "news",
+      "source": "The Verge AI",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published_at": "2026-12-24 18:50",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 4.8,
+      "total_score": 4.36
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "CrowdGPT/Crowd-v1.7",
+      "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
+      "published_at": "2026-12-25 14:39",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 3,
+        "downloads": 5047
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.0,
+      "total_score": 4.27
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "discussion_url": "https://news.ycombinator.com/item?id=51038407",
+      "published_at": "2026-12-24 22:55",
+      "summary": "",
+      "metrics": {
+        "points": 14,
+        "comments": 4
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.0,
+      "total_score": 4.21
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4",
+      "url": "https://huggingface.co/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-hot_iq-8xV100-SXM2-PP2xTP4",
+      "published_at": "2026-12-25 14:35",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 2,
+        "downloads": 9963
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.0,
+      "total_score": 4.21
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "ryantm/nixperf",
+      "url": "https://github.com/ryantm/nixperf",
+      "published_at": "2026-12-25 01:43",
+      "summary": "Nix evaluation profiler, LLM-digestible trace generator, and ultra-fast pathological-pattern linter",
+      "language": "Go",
+      "topics": [],
+      "metrics": {
+        "stars": 19,
+        "forks": 0
+      },
+      "heat_score": 5.1,
+      "practical_score": 3.0,
+      "total_score": 4.16
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "AmaanP314/youtube-xlm-roberta-base-sentiment-multilingual",
+      "url": "https://huggingface.co/AmaanP314/youtube-xlm-roberta-base-sentiment-multilingual",
+      "published_at": "2026-12-25 14:31",
+      "summary": "pipeline: text-classification",
+      "metrics": {
+        "likes": 5,
+        "downloads": 38
+      },
+      "heat_score": 5.1,
+      "practical_score": 3.0,
+      "total_score": 4.16
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51042531",
+      "published_at": "2026-12-25 04:40",
+      "summary": "",
+      "metrics": {
+        "points": 15,
+        "comments": 2
+      },
+      "heat_score": 5.0,
+      "practical_score": 3.0,
+      "total_score": 4.1
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "discussion_url": "https://news.ycombinator.com/item?id=51038338",
+      "published_at": "2026-12-24 22:50",
+      "summary": "",
+      "metrics": {
+        "points": 14,
+        "comments": 2
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.0,
+      "total_score": 4.04
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "yaojingang/GEOInflow-Lite",
+      "url": "https://github.com/yaojingang/GEOInflow-Lite",
+      "published_at": "2026-12-25 09:24",
+      "summary": "轻量自托管网站统计，分析真人访问、AI 爬虫抓取和 AI 引荐转化。Self-hosted web analytics for human visitors, AI crawlers and referrals. Node.js + SQLite, zero npm dependencies. 作者博客 https://www.laoyao.cn ｜ 作者 X https://x.com/yaojingang ｜ 猎看科技官网 https://www.liekan.com",
+      "language": "JavaScript",
+      "topics": [
+        "ai-crawlers",
+        "generative-engine-optimization",
+        "geo",
+        "nodejs",
+        "privacy",
+        "self-hosted"
+      ],
+      "metrics": {
+        "stars": 16,
+        "forks": 4
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.0,
+      "total_score": 4.04
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
+      "url": "https://twitter.com/sama/status/2135841878721589325",
+      "discussion_url": "https://news.ycombinator.com/item?id=51034492",
+      "published_at": "2026-12-24 15:28",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 4
+      },
+      "heat_score": 4.8,
+      "practical_score": 3.0,
+      "total_score": 3.99
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "I'm a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51040982",
+      "published_at": "2026-12-25 02:25",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 1
+      },
+      "heat_score": 4.3,
+      "practical_score": 3.0,
+      "total_score": 3.72
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Google admits AI search is making 'far fewer people' visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "discussion_url": "https://news.ycombinator.com/item?id=51040656",
+      "published_at": "2026-12-25 01:54",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 0
+      },
+      "heat_score": 4.1,
+      "practical_score": 3.0,
+      "total_score": 3.6
+    },
+    {
+      "category": "news",
+      "source": "TechCrunch AI",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24 23:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 3.0,
+      "total_score": 3.55
+    }
+  ]
+}
