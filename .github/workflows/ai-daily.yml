@@ -1,0 +1,47 @@
+name: AI 每日情报采集
+
+on:
+  schedule:
+    # GitHub cron 按 UTC 计算：UTC 00:03 = 北京时间 08:03。
+    # 故意错开整点 3 分钟：整点是 GitHub 高负载时段，定时任务容易被延迟甚至丢弃。
+    - cron: "3 0 * * *"
+  workflow_dispatch: {} # 也可在 Actions 页面手动补跑
+
+permissions:
+  contents: write # 把当期 data/ 与 reports/ 提交回仓库
+
+concurrency:
+  group: ai-daily-intel
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 采集过去 24 小时 AI 情报（零付费 Key）
+        env:
+          # 内置 token 只用于提高 GitHub Search API 限额，不需要任何 Secret
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: Asia/Shanghai
+        run: python3 scripts/collect.py
+
+      - name: 提交当期情报回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then
+            echo "本期无变化，不提交"
+          else
+            git commit -m "AI情报 $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
