@@ -1,0 +1,754 @@
+{
+  "date_beijing": "2026-12-26",
+  "generated_at_beijing": "2026-12-26 08:47",
+  "window_hours": 24,
+  "window_start_beijing": "2026-12-25 08:47",
+  "total": 38,
+  "counts": {
+    "open_source": 14,
+    "news": 18,
+    "model": 6
+  },
+  "source_status": [
+    {
+      "source": "OpenAI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hugging Face 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "NVIDIA 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "Hacker News",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "source": "GitHub",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "source": "Hugging Face",
+      "ok": true,
+      "count": 7
+    }
+  ],
+  "items": [
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "moysesinsan23/clickup-full-bajaren",
+      "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+      "published_at": "2026-12-25 23:53",
+      "summary": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "claude-code",
+        "claude-duet",
+        "clickup",
+        "clickup-api"
+      ],
+      "metrics": {
+        "stars": 132,
+        "forks": 0
+      },
+      "heat_score": 7.8,
+      "practical_score": 6.6,
+      "total_score": 7.26
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050528",
+      "published_at": "2026-12-25 23:34",
+      "summary": "",
+      "metrics": {
+        "points": 248,
+        "comments": 165
+      },
+      "heat_score": 9.6,
+      "practical_score": 3.0,
+      "total_score": 6.63
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "farrashaykar/AnywhereMCP",
+      "url": "https://github.com/farrashaykar/AnywhereMCP",
+      "published_at": "2026-12-26 03:17",
+      "summary": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "browser-automation",
+        "desktop-automation",
+        "developer-tools"
+      ],
+      "metrics": {
+        "stars": 100,
+        "forks": 14
+      },
+      "heat_score": 7.4,
+      "practical_score": 5.7,
+      "total_score": 6.63
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+      "published_at": "2026-12-26 03:58",
+      "summary": "",
+      "metrics": {
+        "points": 177,
+        "comments": 112
+      },
+      "heat_score": 9.1,
+      "practical_score": 3.0,
+      "total_score": 6.36
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Heman10x-NGU/llama.blood",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
+      "published_at": "2026-12-25 20:11",
+      "summary": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "blood-lang",
+        "gguf",
+        "inference",
+        "llama-cpp",
+        "llm"
+      ],
+      "metrics": {
+        "stars": 68,
+        "forks": 3
+      },
+      "heat_score": 6.8,
+      "practical_score": 5.7,
+      "total_score": 6.3
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "published_at": "2026-12-25 14:04",
+      "summary": "模型、MCP、Agent三大网关合一",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 7.6,
+      "total_score": 6.06
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050975",
+      "published_at": "2026-12-26 00:21",
+      "summary": "",
+      "metrics": {
+        "points": 55,
+        "comments": 39
+      },
+      "heat_score": 7.5,
+      "practical_score": 3.9,
+      "total_score": 5.88
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Motionsites-AI/cinematic-scroll",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "published_at": "2026-12-25 12:56",
+      "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "cinematic",
+        "claude-code",
+        "claude-skill",
+        "html",
+        "interactive"
+      ],
+      "metrics": {
+        "stars": 62,
+        "forks": 6
+      },
+      "heat_score": 6.7,
+      "practical_score": 4.8,
+      "total_score": 5.85
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "LegoFighter/pixelart-studio-engine",
+      "url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "published_at": "2026-12-25 19:59",
+      "summary": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+      "language": "Rust",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "lua",
+        "mcp",
+        "pixel-art",
+        "rust"
+      ],
+      "metrics": {
+        "stars": 50,
+        "forks": 3
+      },
+      "heat_score": 6.4,
+      "practical_score": 4.8,
+      "total_score": 5.68
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "published_at": "2026-12-25 11:44",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 6.7,
+      "total_score": 5.66
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "essamalaa5500-hue/aida64-extreme",
+      "url": "https://github.com/essamalaa5500-hue/aida64-extreme",
+      "published_at": "2026-12-25 09:03",
+      "summary": "Monitor temperatures, fan speeds, and power draw in customizable SensorPanel gauges.",
+      "language": "HTML",
+      "topics": [
+        "hardware-diagnostics",
+        "hardware-monitoring",
+        "sensor-monitoring",
+        "sensor-panel",
+        "sensorpanel",
+        "system-information"
+      ],
+      "metrics": {
+        "stars": 133,
+        "forks": 0
+      },
+      "heat_score": 7.8,
+      "practical_score": 3.0,
+      "total_score": 5.64
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "luisgto8815/canva-ai-pro-windows",
+      "url": "https://github.com/luisgto8815/canva-ai-pro-windows",
+      "published_at": "2026-12-25 23:56",
+      "summary": "Canva Ai Pro Windows converts written prompts into editable text and images.",
+      "language": "HTML",
+      "topics": [
+        "brand-kit",
+        "canva",
+        "canva-app",
+        "canva-desktop",
+        "canva-export-tools",
+        "canva-free"
+      ],
+      "metrics": {
+        "stars": 133,
+        "forks": 0
+      },
+      "heat_score": 7.8,
+      "practical_score": 3.0,
+      "total_score": 5.64
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Anjney-k/raycast-pro",
+      "url": "https://github.com/Anjney-k/raycast-pro",
+      "published_at": "2026-12-25 23:59",
+      "summary": "Raycast Pro generates screen-aware AI text and syncs snippets across Mac, Windows, iOS",
+      "language": "HTML",
+      "topics": [
+        "launcher",
+        "macos",
+        "productivity",
+        "promo-code",
+        "raycast",
+        "raycast-ai"
+      ],
+      "metrics": {
+        "stars": 133,
+        "forks": 0
+      },
+      "heat_score": 7.8,
+      "practical_score": 3.0,
+      "total_score": 5.64
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "wellmade-play/deepseek-jailbreak-proxy",
+      "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+      "published_at": "2026-12-25 17:04",
+      "summary": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
+      "language": "Python",
+      "topics": [
+        "deepseek",
+        "jailbreak",
+        "llm",
+        "openai-compatible",
+        "proxy",
+        "red-teaming"
+      ],
+      "metrics": {
+        "stars": 57,
+        "forks": 7
+      },
+      "heat_score": 6.6,
+      "practical_score": 3.9,
+      "total_score": 5.38
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050198",
+      "published_at": "2026-12-25 22:59",
+      "summary": "",
+      "metrics": {
+        "points": 68,
+        "comments": 13
+      },
+      "heat_score": 7.2,
+      "practical_score": 3.0,
+      "total_score": 5.31
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052341",
+      "published_at": "2026-12-26 02:29",
+      "summary": "",
+      "metrics": {
+        "points": 30,
+        "comments": 29
+      },
+      "heat_score": 6.9,
+      "practical_score": 3.0,
+      "total_score": 5.15
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Aaryan6/ai-video-library",
+      "url": "https://github.com/Aaryan6/ai-video-library",
+      "published_at": "2026-12-25 20:38",
+      "summary": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.",
+      "language": "HTML",
+      "topics": [
+        "ai-video",
+        "captions",
+        "gsap",
+        "motion-graphics",
+        "short-form-video",
+        "video-library"
+      ],
+      "metrics": {
+        "stars": 41,
+        "forks": 16
+      },
+      "heat_score": 6.1,
+      "practical_score": 3.9,
+      "total_score": 5.11
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051727",
+      "published_at": "2026-12-26 01:35",
+      "summary": "",
+      "metrics": {
+        "points": 35,
+        "comments": 1
+      },
+      "heat_score": 6.0,
+      "practical_score": 3.9,
+      "total_score": 5.05
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "andykog/lease-please",
+      "url": "https://github.com/andykog/lease-please",
+      "published_at": "2026-12-26 06:06",
+      "summary": "Lets your coding agents take turns, politely.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-coordination",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "codex-plugin",
+        "coding-agents"
+      ],
+      "metrics": {
+        "stars": 30,
+        "forks": 7
+      },
+      "heat_score": 5.7,
+      "practical_score": 3.9,
+      "total_score": 4.89
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "PavelDemyanenko/nexile-interior-ai",
+      "url": "https://github.com/PavelDemyanenko/nexile-interior-ai",
+      "published_at": "2026-12-25 23:53",
+      "summary": "Open-source AI interior designer: a ReAct agent restyles a room photo while preserving its layout and returns real, purchasable products (pgvector-matched). Spring Boot + Kotlin Multiplatform Android. AGPL-3.0.",
+      "language": "Java",
+      "topics": [
+        "agpl-3-0",
+        "ai",
+        "android",
+        "compose-multiplatform",
+        "generative-ai",
+        "interior-design"
+      ],
+      "metrics": {
+        "stars": 17,
+        "forks": 0
+      },
+      "heat_score": 4.9,
+      "practical_score": 4.8,
+      "total_score": 4.86
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "published_at": "2026-12-25 15:33",
+      "summary": "",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.9,
+      "total_score": 4.85
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "published_at": "2026-12-25 09:13",
+      "summary": "17个Agent，自己把婚结了、娃养了",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.9,
+      "total_score": 4.85
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "LLMs love explaining my own work to me",
+      "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51047027",
+      "published_at": "2026-12-25 15:19",
+      "summary": "",
+      "metrics": {
+        "points": 28,
+        "comments": 11
+      },
+      "heat_score": 6.3,
+      "practical_score": 3.0,
+      "total_score": 4.82
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "frank8465/Swift-1.5-Qwen3.8-Flash-Next-GPTQ-W4A8-Radiance-AMD-R9700",
+      "url": "https://huggingface.co/frank8465/Swift-1.5-Qwen3.8-Flash-Next-GPTQ-W4A8-Radiance-AMD-R9700",
+      "published_at": "2026-12-26 08:32",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 10,
+        "downloads": 657
+      },
+      "heat_score": 6.0,
+      "practical_score": 3.0,
+      "total_score": 4.65
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "AgentExams/RSIBench",
+      "url": "https://github.com/AgentExams/RSIBench",
+      "published_at": "2026-12-25 18:52",
+      "summary": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 20,
+        "forks": 0
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.9,
+      "total_score": 4.62
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050813",
+      "published_at": "2026-12-26 00:03",
+      "summary": "",
+      "metrics": {
+        "points": 10,
+        "comments": 1
+      },
+      "heat_score": 4.4,
+      "practical_score": 4.8,
+      "total_score": 4.58
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "published_at": "2026-12-25 15:27",
+      "summary": "Adam之父也差点丢饭碗",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.0,
+      "total_score": 4.44
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "ManniX-ITA/opencoti-llamafile",
+      "url": "https://huggingface.co/ManniX-ITA/opencoti-llamafile",
+      "published_at": "2026-12-26 08:42",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 4,
+        "downloads": 26451
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "CrowdGPT/Crowd-v1.7",
+      "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
+      "published_at": "2026-12-26 08:46",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 3,
+        "downloads": 7667
+      },
+      "heat_score": 5.4,
+      "practical_score": 3.0,
+      "total_score": 4.32
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "DeepNarra/Hiraya",
+      "url": "https://huggingface.co/DeepNarra/Hiraya",
+      "published_at": "2026-12-26 08:44",
+      "summary": "pipeline: text-to-image",
+      "metrics": {
+        "likes": 2,
+        "downloads": 18182
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.0,
+      "total_score": 4.27
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+      "url": "https://huggingface.co/Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+      "published_at": "2026-12-26 08:43",
+      "summary": "pipeline: image-text-to-text",
+      "metrics": {
+        "likes": 2,
+        "downloads": 13169
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.0,
+      "total_score": 4.27
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "zenlm/zen7-mini-35b-a3b-GGUF",
+      "url": "https://huggingface.co/zenlm/zen7-mini-35b-a3b-GGUF",
+      "published_at": "2026-12-26 08:42",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 2,
+        "downloads": 17172
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.0,
+      "total_score": 4.27
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "yaojingang/GEOInflow-Lite",
+      "url": "https://github.com/yaojingang/GEOInflow-Lite",
+      "published_at": "2026-12-25 09:24",
+      "summary": "轻量自托管网站统计，分析真人访问、AI 爬虫抓取和 AI 引荐转化。Self-hosted web analytics for human visitors, AI crawlers and referrals. Node.js + SQLite, zero npm dependencies. 作者博客 https://www.laoyao.cn ｜ 作者 X https://x.com/yaojingang ｜ 猎看科技官网 https://www.liekan.com",
+      "language": "JavaScript",
+      "topics": [
+        "ai-crawlers",
+        "generative-engine-optimization",
+        "geo",
+        "nodejs",
+        "privacy",
+        "self-hosted"
+      ],
+      "metrics": {
+        "stars": 20,
+        "forks": 5
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.0,
+      "total_score": 4.21
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048403",
+      "published_at": "2026-12-25 19:26",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 0
+      },
+      "heat_score": 4.1,
+      "practical_score": 3.9,
+      "total_score": 4.01
+    },
+    {
+      "category": "news",
+      "source": "TechCrunch AI",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published_at": "2026-12-26 07:25",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 3.9,
+      "total_score": 3.96
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
+      "url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050613",
+      "published_at": "2026-12-25 23:44",
+      "summary": "",
+      "metrics": {
+        "points": 13,
+        "comments": 0
+      },
+      "heat_score": 4.6,
+      "practical_score": 3.0,
+      "total_score": 3.88
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "The case against a zero-sum AI race",
+      "url": "https://restofworld.org/2026/us-china-ai-race-safety/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51054250",
+      "published_at": "2026-12-26 05:40",
+      "summary": "",
+      "metrics": {
+        "points": 10,
+        "comments": 2
+      },
+      "heat_score": 4.6,
+      "practical_score": 3.0,
+      "total_score": 3.88
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "discussion_url": "https://news.ycombinator.com/item?id=51047225",
+      "published_at": "2026-12-25 15:54",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 2
+      },
+      "heat_score": 4.5,
+      "practical_score": 3.0,
+      "total_score": 3.83
+    }
+  ]
+}
