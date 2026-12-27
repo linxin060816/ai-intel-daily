@@ -1,0 +1,698 @@
+{
+  "date_beijing": "2026-12-27",
+  "generated_at_beijing": "2026-12-27 08:45",
+  "window_hours": 24,
+  "window_start_beijing": "2026-12-26 08:45",
+  "total": 38,
+  "counts": {
+    "news": 22,
+    "open_source": 10,
+    "model": 6
+  },
+  "source_status": [
+    {
+      "source": "OpenAI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 官方",
+      "ok": false,
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "source": "Hugging Face 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "NVIDIA 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Hacker News",
+      "ok": true,
+      "count": 22
+    },
+    {
+      "source": "GitHub",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": "Hugging Face",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "items": [
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+      "published_at": "2026-12-27 00:19",
+      "summary": "",
+      "metrics": {
+        "points": 746,
+        "comments": 316
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.9,
+      "total_score": 7.25
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "discussion_url": "https://news.ycombinator.com/item?id=51062008",
+      "published_at": "2026-12-26 23:20",
+      "summary": "",
+      "metrics": {
+        "points": 246,
+        "comments": 140
+      },
+      "heat_score": 9.5,
+      "practical_score": 3.9,
+      "total_score": 6.98
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "discussion_url": "https://news.ycombinator.com/item?id=51063812",
+      "published_at": "2026-12-27 01:23",
+      "summary": "",
+      "metrics": {
+        "points": 161,
+        "comments": 198
+      },
+      "heat_score": 9.5,
+      "practical_score": 3.0,
+      "total_score": 6.58
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+      "published_at": "2026-12-26 14:21",
+      "summary": "",
+      "metrics": {
+        "points": 179,
+        "comments": 191
+      },
+      "heat_score": 9.5,
+      "practical_score": 3.0,
+      "total_score": 6.58
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "discussion_url": "https://news.ycombinator.com/item?id=51056347",
+      "published_at": "2026-12-26 09:55",
+      "summary": "",
+      "metrics": {
+        "points": 91,
+        "comments": 105
+      },
+      "heat_score": 8.6,
+      "practical_score": 3.0,
+      "total_score": 6.08
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "XllmAPP1/ai-model-access-guide",
+      "url": "https://github.com/XllmAPP1/ai-model-access-guide",
+      "published_at": "2026-12-26 22:47",
+      "summary": "AI 模型限制与破甲/破限失败排障：提示词无效、模型拒答、上下文截断、artex 受限、API 429。 / AI limits & failed jailbreak guide: refusals, prompts, truncation, artex, API 429.",
+      "language": "",
+      "topics": [],
+      "metrics": {
+        "stars": 27,
+        "forks": 1
+      },
+      "heat_score": 5.6,
+      "practical_score": 5.7,
+      "total_score": 5.64
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "discussion_url": "https://news.ycombinator.com/item?id=51060978",
+      "published_at": "2026-12-26 21:48",
+      "summary": "",
+      "metrics": {
+        "points": 32,
+        "comments": 66
+      },
+      "heat_score": 7.7,
+      "practical_score": 3.0,
+      "total_score": 5.59
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "skydivelight/SkydiveLight",
+      "url": "https://github.com/skydivelight/SkydiveLight",
+      "published_at": "2026-12-26 21:47",
+      "summary": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 24,
+        "forks": 1
+      },
+      "heat_score": 5.4,
+      "practical_score": 5.7,
+      "total_score": 5.54
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "mcncarl/Reed",
+      "url": "https://github.com/mcncarl/Reed",
+      "published_at": "2026-12-26 12:01",
+      "summary": "Local, read-only queries for authorized WeChat, WeCom, QQ, Feishu, Lark, Gmail and AI conversation snapshots",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 68,
+        "forks": 17
+      },
+      "heat_score": 6.8,
+      "practical_score": 3.9,
+      "total_score": 5.5
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "discussion_url": "https://news.ycombinator.com/item?id=51056597",
+      "published_at": "2026-12-26 10:32",
+      "summary": "",
+      "metrics": {
+        "points": 38,
+        "comments": 41
+      },
+      "heat_score": 7.4,
+      "practical_score": 3.0,
+      "total_score": 5.42
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "badlogic/pi-roam-computer-use",
+      "url": "https://github.com/badlogic/pi-roam-computer-use",
+      "published_at": "2026-12-26 12:23",
+      "summary": "Computer use and remote desktop for Pi Roam: agents work in the apps of a Mac or Windows PC in the background, people see and control its screen from a browser or a phone",
+      "language": "TypeScript",
+      "topics": [
+        "computer-use",
+        "macos",
+        "pi-roam-plugin",
+        "remote-desktop",
+        "windows"
+      ],
+      "metrics": {
+        "stars": 56,
+        "forks": 5
+      },
+      "heat_score": 6.6,
+      "practical_score": 3.9,
+      "total_score": 5.38
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Allencake/hedge-fund-trading-algorithms",
+      "url": "https://github.com/Allencake/hedge-fund-trading-algorithms",
+      "published_at": "2026-12-26 21:39",
+      "summary": "252 套对冲基金与量化交易策略开源库（全中文版）：101 个 Python 因子公式代码 + 151 个白话量化策略，可直接喂给 AI Agent 拿真实行情回测。",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 31,
+        "forks": 3
+      },
+      "heat_score": 5.8,
+      "practical_score": 4.8,
+      "total_score": 5.35
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "discussion_url": "https://news.ycombinator.com/item?id=51061116",
+      "published_at": "2026-12-26 22:04",
+      "summary": "",
+      "metrics": {
+        "points": 32,
+        "comments": 28
+      },
+      "heat_score": 7.0,
+      "practical_score": 3.0,
+      "total_score": 5.2
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51067754",
+      "published_at": "2026-12-27 06:49",
+      "summary": "",
+      "metrics": {
+        "points": 24,
+        "comments": 36
+      },
+      "heat_score": 7.0,
+      "practical_score": 3.0,
+      "total_score": 5.2
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Why biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51065739",
+      "published_at": "2026-12-27 03:49",
+      "summary": "",
+      "metrics": {
+        "points": 17,
+        "comments": 36
+      },
+      "heat_score": 6.9,
+      "practical_score": 3.0,
+      "total_score": 5.15
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "lusor-ai/blood-phone",
+      "url": "https://github.com/lusor-ai/blood-phone",
+      "published_at": "2026-12-26 22:32",
+      "summary": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+      "language": "Shell",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "android-automation",
+        "blood",
+        "claude-code"
+      ],
+      "metrics": {
+        "stars": 20,
+        "forks": 2
+      },
+      "heat_score": 5.2,
+      "practical_score": 4.8,
+      "total_score": 5.02
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "arhen/pi-blood",
+      "url": "https://github.com/arhen/pi-blood",
+      "published_at": "2026-12-26 15:17",
+      "summary": "pi, a coding agent for the terminal, ported to Blood. Alpha.",
+      "language": "JavaScript",
+      "topics": [],
+      "metrics": {
+        "stars": 34,
+        "forks": 1
+      },
+      "heat_score": 5.9,
+      "practical_score": 3.9,
+      "total_score": 5.0
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "umitunc/gemini-best-practice-skills",
+      "url": "https://github.com/umitunc/gemini-best-practice-skills",
+      "published_at": "2026-12-26 11:33",
+      "summary": "Complete 2026 Gemini & Google Antigravity Constitution, Token-Optimal Model Router, Deterministic Hooks, and 16 Production Agent Skills (Engineering, UI/Motion, 3D/CAD, Game/VR, Music/Audio, Video & Art).",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "gemini",
+        "mcp",
+        "multimodal"
+      ],
+      "metrics": {
+        "stars": 17,
+        "forks": 1
+      },
+      "heat_score": 4.9,
+      "practical_score": 4.8,
+      "total_score": 4.86
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "discussion_url": "https://news.ycombinator.com/item?id=51057520",
+      "published_at": "2026-12-26 12:47",
+      "summary": "",
+      "metrics": {
+        "points": 21,
+        "comments": 13
+      },
+      "heat_score": 6.1,
+      "practical_score": 3.0,
+      "total_score": 4.71
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "published_at": "2026-12-27 08:41",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 8,
+        "downloads": 65260
+      },
+      "heat_score": 6.1,
+      "practical_score": 3.0,
+      "total_score": 4.71
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "ThalisAI/solstice-62m-pixel-art",
+      "url": "https://huggingface.co/ThalisAI/solstice-62m-pixel-art",
+      "published_at": "2026-12-27 08:40",
+      "summary": "pipeline: text-to-image",
+      "metrics": {
+        "likes": 9,
+        "downloads": 1643
+      },
+      "heat_score": 5.9,
+      "practical_score": 3.0,
+      "total_score": 4.6
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "37800556-boop/alien-story-skill",
+      "url": "https://github.com/37800556-boop/alien-story-skill",
+      "published_at": "2026-12-26 12:37",
+      "summary": "外星人科普剧情带货 Skill。给出产品名，从功效、历史故事或冷知识切入，生成 2–3 分钟中文短剧。适用于 Codex、Claude Code 等 AI Agent。",
+      "language": "",
+      "topics": [],
+      "metrics": {
+        "stars": 17,
+        "forks": 7
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.9,
+      "total_score": 4.45
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "published_at": "2026-12-26 09:53",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.0,
+      "total_score": 4.44
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "litert-community/LFM3-VL-2B-LiteRT",
+      "url": "https://huggingface.co/litert-community/LFM3-VL-2B-LiteRT",
+      "published_at": "2026-12-27 08:41",
+      "summary": "pipeline: image-text-to-text",
+      "metrics": {
+        "likes": 5,
+        "downloads": 4059
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "CrowdGPT/Crowd-v1.7",
+      "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
+      "published_at": "2026-12-27 08:41",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 4,
+        "downloads": 10658
+      },
+      "heat_score": 5.5,
+      "practical_score": 3.0,
+      "total_score": 4.38
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "discussion_url": "https://news.ycombinator.com/item?id=51068225",
+      "published_at": "2026-12-27 07:38",
+      "summary": "",
+      "metrics": {
+        "points": 12,
+        "comments": 1
+      },
+      "heat_score": 4.6,
+      "practical_score": 3.9,
+      "total_score": 4.29
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Hoedhud/GNNM_bumblecore_300m",
+      "url": "https://huggingface.co/Hoedhud/GNNM_bumblecore_300m",
+      "published_at": "2026-12-27 08:44",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 3,
+        "downloads": 7030
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.0,
+      "total_score": 4.27
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "aryai-Labs/aryai-cyber-flux",
+      "url": "https://huggingface.co/aryai-Labs/aryai-cyber-flux",
+      "published_at": "2026-12-27 08:45",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 2,
+        "downloads": 8502
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.0,
+      "total_score": 4.21
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+      "url": "https://github.com/openpol-world/openpol",
+      "discussion_url": "https://news.ycombinator.com/item?id=51057625",
+      "published_at": "2026-12-26 13:06",
+      "summary": "",
+      "metrics": {
+        "points": 14,
+        "comments": 3
+      },
+      "heat_score": 5.1,
+      "practical_score": 3.0,
+      "total_score": 4.16
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+      "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+      "discussion_url": "https://news.ycombinator.com/item?id=51059460",
+      "published_at": "2026-12-26 18:14",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 1
+      },
+      "heat_score": 4.3,
+      "practical_score": 3.9,
+      "total_score": 4.12
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "yeonseo-studio/hanbok-prompt-kit",
+      "url": "https://github.com/yeonseo-studio/hanbok-prompt-kit",
+      "published_at": "2026-12-26 19:14",
+      "summary": "Authentic Korean Hanbok & Joseon Palace AI Prompt Kit · 63 garments/props, 25 palace/hanok spaces, gat & anatomy guides, anti-confusion negatives, 11 samples, 5 YouTube reference links",
+      "language": "Python",
+      "topics": [
+        "ai-art",
+        "ai-video",
+        "hanbok",
+        "hanok",
+        "joseon",
+        "korean-culture"
+      ],
+      "metrics": {
+        "stars": 18,
+        "forks": 1
+      },
+      "heat_score": 5.0,
+      "practical_score": 3.0,
+      "total_score": 4.1
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "discussion_url": "https://news.ycombinator.com/item?id=51066020",
+      "published_at": "2026-12-27 04:11",
+      "summary": "",
+      "metrics": {
+        "points": 10,
+        "comments": 0
+      },
+      "heat_score": 4.2,
+      "practical_score": 3.9,
+      "total_score": 4.07
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "discussion_url": "https://news.ycombinator.com/item?id=51065582",
+      "published_at": "2026-12-27 03:36",
+      "summary": "",
+      "metrics": {
+        "points": 14,
+        "comments": 2
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.0,
+      "total_score": 4.04
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "How Coding with AI Made Me a Dumber Software Engineer",
+      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+      "discussion_url": "https://news.ycombinator.com/item?id=51066902",
+      "published_at": "2026-12-27 05:27",
+      "summary": "",
+      "metrics": {
+        "points": 15,
+        "comments": 0
+      },
+      "heat_score": 4.8,
+      "practical_score": 3.0,
+      "total_score": 3.99
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "AI writes code, so I started writing books",
+      "url": "https://beekmann.substack.com/p/writing-books",
+      "discussion_url": "https://news.ycombinator.com/item?id=51061155",
+      "published_at": "2026-12-26 22:07",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 2
+      },
+      "heat_score": 4.5,
+      "practical_score": 3.0,
+      "total_score": 3.83
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "How Did Tech Companies Show Us How We Should Use A.I. In 2026?",
+      "url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51064712",
+      "published_at": "2026-12-27 02:31",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 1
+      },
+      "heat_score": 4.3,
+      "practical_score": 3.0,
+      "total_score": 3.72
+    },
+    {
+      "category": "news",
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published_at": "2026-12-27 05:30",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 3.0,
+      "total_score": 3.55
+    },
+    {
+      "category": "news",
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published_at": "2026-12-27 02:25",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 3.0,
+      "total_score": 3.55
+    }
+  ]
+}
