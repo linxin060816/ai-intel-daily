@@ -1,12 +1,12 @@
 {
-  "date_beijing": "2026-12-27",
-  "generated_at_beijing": "2026-12-27 08:45",
+  "date_beijing": "2026-12-28",
+  "generated_at_beijing": "2026-12-28 08:49",
   "window_hours": 24,
-  "window_start_beijing": "2026-12-26 08:45",
-  "total": 38,
+  "window_start_beijing": "2026-12-27 08:49",
+  "total": 44,
   "counts": {
-    "news": 22,
-    "open_source": 10,
+    "news": 21,
+    "open_source": 17,
     "model": 6
   },
   "source_status": [
@@ -38,7 +38,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "source": "The Verge AI",
@@ -48,382 +48,506 @@
     {
       "source": "量子位",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "source": "Hacker News",
       "ok": true,
-      "count": 22
+      "count": 23
     },
     {
       "source": "GitHub",
       "ok": true,
-      "count": 10
+      "count": 17
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "count": 8
+      "count": 6
     }
   ],
   "items": [
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "discussion_url": "https://news.ycombinator.com/item?id=51062875",
-      "published_at": "2026-12-27 00:19",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "discussion_url": "https://news.ycombinator.com/item?id=51072023",
+      "published_at": "2026-12-27 17:16",
       "summary": "",
       "metrics": {
-        "points": 746,
-        "comments": 316
+        "points": 504,
+        "comments": 249
       },
       "heat_score": 10.0,
-      "practical_score": 3.9,
-      "total_score": 7.25
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "discussion_url": "https://news.ycombinator.com/item?id=51062008",
-      "published_at": "2026-12-26 23:20",
-      "summary": "",
-      "metrics": {
-        "points": 246,
-        "comments": 140
-      },
-      "heat_score": 9.5,
-      "practical_score": 3.9,
-      "total_score": 6.98
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "discussion_url": "https://news.ycombinator.com/item?id=51063812",
-      "published_at": "2026-12-27 01:23",
-      "summary": "",
-      "metrics": {
-        "points": 161,
-        "comments": 198
-      },
-      "heat_score": 9.5,
       "practical_score": 3.0,
-      "total_score": 6.58
+      "total_score": 6.85
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "discussion_url": "https://news.ycombinator.com/item?id=51058031",
-      "published_at": "2026-12-26 14:21",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "discussion_url": "https://news.ycombinator.com/item?id=51073598",
+      "published_at": "2026-12-27 21:29",
       "summary": "",
       "metrics": {
-        "points": 179,
-        "comments": 191
+        "points": 344,
+        "comments": 273
       },
-      "heat_score": 9.5,
+      "heat_score": 10.0,
       "practical_score": 3.0,
-      "total_score": 6.58
+      "total_score": 6.85
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "ShogunCenter/qoder-cn-api-proxy-free",
+      "url": "https://github.com/ShogunCenter/qoder-cn-api-proxy-free",
+      "published_at": "2026-12-28 00:25",
+      "summary": "Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN CLI endpoints through an OpenAI-compatible API interface. Developers use it to route requests from personal Qoder accounts into third-party clients, scripts, and coding agents without commercial billing.",
+      "language": "Python",
+      "topics": [
+        "anthropic-compatible",
+        "api",
+        "claude-code",
+        "openai-compatible",
+        "opencode",
+        "proxy"
+      ],
+      "metrics": {
+        "stars": 24,
+        "forks": 0
+      },
+      "heat_score": 5.4,
+      "practical_score": 8.4,
+      "total_score": 6.75
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "discussion_url": "https://news.ycombinator.com/item?id=51056347",
-      "published_at": "2026-12-26 09:55",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51070459",
+      "published_at": "2026-12-27 12:46",
       "summary": "",
       "metrics": {
-        "points": 91,
-        "comments": 105
+        "points": 142,
+        "comments": 68
+      },
+      "heat_score": 8.6,
+      "practical_score": 3.9,
+      "total_score": 6.49
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "deepopen-com/daacoo",
+      "url": "https://github.com/deepopen-com/daacoo",
+      "published_at": "2026-12-27 18:35",
+      "summary": "Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions for AI Toys, Companions, and Devices",
+      "language": "TypeScript",
+      "topics": [],
+      "metrics": {
+        "stars": 207,
+        "forks": 0
+      },
+      "heat_score": 8.4,
+      "practical_score": 3.9,
+      "total_score": 6.38
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Zeloc-Studio/Zeloc-IM-Studio",
+      "url": "https://github.com/Zeloc-Studio/Zeloc-IM-Studio",
+      "published_at": "2026-12-27 09:22",
+      "summary": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "electronics",
+        "instrument-control",
+        "ivi",
+        "mcp",
+        "measurement"
+      ],
+      "metrics": {
+        "stars": 44,
+        "forks": 0
+      },
+      "heat_score": 6.2,
+      "practical_score": 6.6,
+      "total_score": 6.38
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "AlbionDevTeam/albion-security-disclosure",
+      "url": "https://github.com/AlbionDevTeam/albion-security-disclosure",
+      "published_at": "2026-12-28 08:05",
+      "summary": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+      "language": "",
+      "topics": [],
+      "metrics": {
+        "stars": 335,
+        "forks": 239
+      },
+      "heat_score": 9.0,
+      "practical_score": 3.0,
+      "total_score": 6.3
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "discussion_url": "https://news.ycombinator.com/item?id=51077249",
+      "published_at": "2026-12-28 03:28",
+      "summary": "",
+      "metrics": {
+        "points": 166,
+        "comments": 90
+      },
+      "heat_score": 8.9,
+      "practical_score": 3.0,
+      "total_score": 6.25
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "discussion_url": "https://news.ycombinator.com/item?id=51077159",
+      "published_at": "2026-12-28 03:18",
+      "summary": "",
+      "metrics": {
+        "points": 99,
+        "comments": 94
       },
       "heat_score": 8.6,
       "practical_score": 3.0,
       "total_score": 6.08
     },
     {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "discussion_url": "https://news.ycombinator.com/item?id=51069669",
+      "published_at": "2026-12-27 10:48",
+      "summary": "",
+      "metrics": {
+        "points": 75,
+        "comments": 87
+      },
+      "heat_score": 8.4,
+      "practical_score": 3.0,
+      "total_score": 5.97
+    },
+    {
       "category": "open_source",
       "source": "GitHub",
-      "title": "XllmAPP1/ai-model-access-guide",
-      "url": "https://github.com/XllmAPP1/ai-model-access-guide",
-      "published_at": "2026-12-26 22:47",
-      "summary": "AI 模型限制与破甲/破限失败排障：提示词无效、模型拒答、上下文截断、artex 受限、API 429。 / AI limits & failed jailbreak guide: refusals, prompts, truncation, artex, API 429.",
-      "language": "",
-      "topics": [],
+      "title": "iprotsiuk/garage",
+      "url": "https://github.com/iprotsiuk/garage",
+      "published_at": "2026-12-27 17:06",
+      "summary": "3D car repair guides, built and run by AI agents. Scan your car with a phone and your agent adds it. First car: Mazda MX-5 Miata (2005 Mazdaspeed, NB): timing belt, water pump, oil change, brake fluid, slow power window, door locks that fail, soft top latches, wiring. Free service manuals: lemon-man",
+      "language": "Python",
+      "topics": [
+        "3d-scan",
+        "agentic-ai",
+        "ai-agents",
+        "auto-repair",
+        "automotive",
+        "blender"
+      ],
       "metrics": {
-        "stars": 27,
-        "forks": 1
+        "stars": 41,
+        "forks": 6
       },
-      "heat_score": 5.6,
+      "heat_score": 6.1,
       "practical_score": 5.7,
-      "total_score": 5.64
+      "total_score": 5.92
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "discussion_url": "https://news.ycombinator.com/item?id=51060978",
-      "published_at": "2026-12-26 21:48",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "discussion_url": "https://news.ycombinator.com/item?id=51078365",
+      "published_at": "2026-12-28 05:24",
       "summary": "",
       "metrics": {
-        "points": 32,
-        "comments": 66
+        "points": 62,
+        "comments": 62
+      },
+      "heat_score": 8.0,
+      "practical_score": 3.0,
+      "total_score": 5.75
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "published_at": "2026-12-27 10:20",
+      "summary": "终极目标是亲手下架Claude Code",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 6.7,
+      "total_score": 5.66
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51074176",
+      "published_at": "2026-12-27 22:29",
+      "summary": "",
+      "metrics": {
+        "points": 28,
+        "comments": 63
       },
       "heat_score": 7.7,
       "practical_score": 3.0,
       "total_score": 5.59
     },
     {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "skydivelight/SkydiveLight",
-      "url": "https://github.com/skydivelight/SkydiveLight",
-      "published_at": "2026-12-26 21:47",
-      "summary": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
-      "language": "Python",
-      "topics": [],
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+      "published_at": "2026-12-28 07:05",
+      "summary": "",
       "metrics": {
-        "stars": 24,
-        "forks": 1
+        "points": 59,
+        "comments": 47
       },
-      "heat_score": 5.4,
-      "practical_score": 5.7,
-      "total_score": 5.54
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "mcncarl/Reed",
-      "url": "https://github.com/mcncarl/Reed",
-      "published_at": "2026-12-26 12:01",
-      "summary": "Local, read-only queries for authorized WeChat, WeCom, QQ, Feishu, Lark, Gmail and AI conversation snapshots",
-      "language": "Python",
-      "topics": [],
-      "metrics": {
-        "stars": 68,
-        "forks": 17
-      },
-      "heat_score": 6.8,
-      "practical_score": 3.9,
-      "total_score": 5.5
+      "heat_score": 7.7,
+      "practical_score": 3.0,
+      "total_score": 5.59
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Iran vows to destroy US AI infrastructure if war resumes",
-      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-      "discussion_url": "https://news.ycombinator.com/item?id=51056597",
-      "published_at": "2026-12-26 10:32",
+      "title": "My framework for AI-free game dev",
+      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51078967",
+      "published_at": "2026-12-28 06:34",
       "summary": "",
       "metrics": {
-        "points": 38,
-        "comments": 41
+        "points": 27,
+        "comments": 10
       },
-      "heat_score": 7.4,
-      "practical_score": 3.0,
-      "total_score": 5.42
+      "heat_score": 6.2,
+      "practical_score": 4.8,
+      "total_score": 5.57
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "badlogic/pi-roam-computer-use",
-      "url": "https://github.com/badlogic/pi-roam-computer-use",
-      "published_at": "2026-12-26 12:23",
-      "summary": "Computer use and remote desktop for Pi Roam: agents work in the apps of a Mac or Windows PC in the background, people see and control its screen from a browser or a phone",
-      "language": "TypeScript",
+      "title": "Fei2411/TokenView",
+      "url": "https://github.com/Fei2411/TokenView",
+      "published_at": "2026-12-27 22:39",
+      "summary": "Zero-dependency local token usage, prompt-cache efficiency, speed (tok/s), and model-fingerprint dashboard for coding agents.",
+      "language": "Python",
       "topics": [
-        "computer-use",
-        "macos",
-        "pi-roam-plugin",
-        "remote-desktop",
-        "windows"
+        "analytics",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "dashboard",
+        "devin"
       ],
       "metrics": {
-        "stars": 56,
-        "forks": 5
-      },
-      "heat_score": 6.6,
-      "practical_score": 3.9,
-      "total_score": 5.38
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "Allencake/hedge-fund-trading-algorithms",
-      "url": "https://github.com/Allencake/hedge-fund-trading-algorithms",
-      "published_at": "2026-12-26 21:39",
-      "summary": "252 套对冲基金与量化交易策略开源库（全中文版）：101 个 Python 因子公式代码 + 151 个白话量化策略，可直接喂给 AI Agent 拿真实行情回测。",
-      "language": "Python",
-      "topics": [],
-      "metrics": {
-        "stars": 31,
+        "stars": 17,
         "forks": 3
       },
-      "heat_score": 5.8,
-      "practical_score": 4.8,
-      "total_score": 5.35
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "If AI is so good, why is no one using it?",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "discussion_url": "https://news.ycombinator.com/item?id=51061116",
-      "published_at": "2026-12-26 22:04",
-      "summary": "",
-      "metrics": {
-        "points": 32,
-        "comments": 28
-      },
-      "heat_score": 7.0,
-      "practical_score": 3.0,
-      "total_score": 5.2
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51067754",
-      "published_at": "2026-12-27 06:49",
-      "summary": "",
-      "metrics": {
-        "points": 24,
-        "comments": 36
-      },
-      "heat_score": 7.0,
-      "practical_score": 3.0,
-      "total_score": 5.2
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Why biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51065739",
-      "published_at": "2026-12-27 03:49",
-      "summary": "",
-      "metrics": {
-        "points": 17,
-        "comments": 36
-      },
-      "heat_score": 6.9,
-      "practical_score": 3.0,
-      "total_score": 5.15
+      "heat_score": 4.9,
+      "practical_score": 5.7,
+      "total_score": 5.26
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "lusor-ai/blood-phone",
-      "url": "https://github.com/lusor-ai/blood-phone",
-      "published_at": "2026-12-26 22:32",
-      "summary": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
-      "language": "Shell",
+      "title": "AncientShadowSpiral/deep-live-cam",
+      "url": "https://github.com/AncientShadowSpiral/deep-live-cam",
+      "published_at": "2026-12-27 21:09",
+      "summary": "Deep Live Cam desktop toolkit for live visual pipelines on Windows 10/11. Self-contained x64 package with local profiles, hot-reload config and minimal dependency footprint.",
+      "language": "",
       "topics": [
-        "adb",
-        "ai-agent",
-        "android",
-        "android-automation",
-        "blood",
-        "claude-code"
+        "ai",
+        "cuda",
+        "deep-live-cam-portable",
+        "deep-live-cam-setup",
+        "face-swap",
+        "faceswap"
       ],
       "metrics": {
         "stars": 20,
-        "forks": 2
+        "forks": 0
       },
       "heat_score": 5.2,
       "practical_score": 4.8,
       "total_score": 5.02
     },
     {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "arhen/pi-blood",
-      "url": "https://github.com/arhen/pi-blood",
-      "published_at": "2026-12-26 15:17",
-      "summary": "pi, a coding agent for the terminal, ported to Blood. Alpha.",
-      "language": "JavaScript",
-      "topics": [],
+      "category": "news",
+      "source": "Hacker News",
+      "title": "You Had No Taste Before AI",
+      "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51077529",
+      "published_at": "2026-12-28 03:57",
+      "summary": "",
       "metrics": {
-        "stars": 34,
-        "forks": 1
+        "points": 33,
+        "comments": 16
       },
-      "heat_score": 5.9,
-      "practical_score": 3.9,
-      "total_score": 5.0
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "umitunc/gemini-best-practice-skills",
-      "url": "https://github.com/umitunc/gemini-best-practice-skills",
-      "published_at": "2026-12-26 11:33",
-      "summary": "Complete 2026 Gemini & Google Antigravity Constitution, Token-Optimal Model Router, Deterministic Hooks, and 16 Production Agent Skills (Engineering, UI/Motion, 3D/CAD, Game/VR, Music/Audio, Video & Art).",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "gemini",
-        "mcp",
-        "multimodal"
-      ],
-      "metrics": {
-        "stars": 17,
-        "forks": 1
-      },
-      "heat_score": 4.9,
-      "practical_score": 4.8,
-      "total_score": 4.86
+      "heat_score": 6.6,
+      "practical_score": 3.0,
+      "total_score": 4.98
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "discussion_url": "https://news.ycombinator.com/item?id=51057520",
-      "published_at": "2026-12-26 12:47",
+      "title": "Hater's Guide to the AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51069941",
+      "published_at": "2026-12-27 11:27",
       "summary": "",
       "metrics": {
-        "points": 21,
-        "comments": 13
+        "points": 30,
+        "comments": 16
       },
-      "heat_score": 6.1,
+      "heat_score": 6.5,
       "practical_score": 3.0,
-      "total_score": 4.71
+      "total_score": 4.93
     },
     {
       "category": "model",
       "source": "Hugging Face",
-      "title": "Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-      "published_at": "2026-12-27 08:41",
-      "summary": "pipeline: text-generation",
+      "title": "MohamedAhmedAE/llava-medical-8B-clip-vit-stage2",
+      "url": "https://huggingface.co/MohamedAhmedAE/llava-medical-8B-clip-vit-stage2",
+      "published_at": "2026-12-28 08:37",
+      "summary": "pipeline: 未标注",
       "metrics": {
-        "likes": 8,
-        "downloads": 65260
+        "likes": 6,
+        "downloads": 3863
       },
-      "heat_score": 6.1,
-      "practical_score": 3.0,
-      "total_score": 4.71
+      "heat_score": 5.7,
+      "practical_score": 3.9,
+      "total_score": 4.89
     },
     {
       "category": "model",
       "source": "Hugging Face",
-      "title": "ThalisAI/solstice-62m-pixel-art",
-      "url": "https://huggingface.co/ThalisAI/solstice-62m-pixel-art",
-      "published_at": "2026-12-27 08:40",
-      "summary": "pipeline: text-to-image",
+      "title": "tetiai/euphon-vad-r",
+      "url": "https://huggingface.co/tetiai/euphon-vad-r",
+      "published_at": "2026-12-28 08:32",
+      "summary": "pipeline: voice-activity-detection",
       "metrics": {
-        "likes": 9,
-        "downloads": 1643
+        "likes": 13,
+        "downloads": 2081
+      },
+      "heat_score": 6.3,
+      "practical_score": 3.0,
+      "total_score": 4.82
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "asilachev/rex-wip",
+      "url": "https://github.com/asilachev/rex-wip",
+      "published_at": "2026-12-27 17:34",
+      "summary": "One dashboard for all the coding agents you run in Rex: what each is doing, and which ones are waiting for you",
+      "language": "Lua",
+      "topics": [
+        "claude-code",
+        "coding-agents",
+        "dashboard",
+        "lua",
+        "rex",
+        "terminal"
+      ],
+      "metrics": {
+        "stars": 25,
+        "forks": 1
+      },
+      "heat_score": 5.5,
+      "practical_score": 3.9,
+      "total_score": 4.78
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "index-pages/humanizer-all",
+      "url": "https://github.com/index-pages/humanizer-all",
+      "published_at": "2026-12-27 18:31",
+      "summary": "humanizer-all: an AI text humanizer skill for Claude Code and Agent Skills. Edits AI-sounding writing in 33 languages so it reads naturally and keeps every fact. No dependencies.",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 24,
+        "forks": 0
+      },
+      "heat_score": 5.4,
+      "practical_score": 3.9,
+      "total_score": 4.73
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Yahiaashry/rustifinizer",
+      "url": "https://github.com/Yahiaashry/rustifinizer",
+      "published_at": "2026-12-28 02:07",
+      "summary": "AI Agent Skill to Analyze any codebase and turn it into Rust with the best architecture possible for the one-to-one functionalities of the project.",
+      "language": "Rust",
+      "topics": [],
+      "metrics": {
+        "stars": 21,
+        "forks": 1
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.9,
+      "total_score": 4.62
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "AshNodeInlet/deepfacelive",
+      "url": "https://github.com/AshNodeInlet/deepfacelive",
+      "published_at": "2026-12-27 21:10",
+      "summary": "Deepfacelive realtime face pipeline for Windows 10/11. Portable x64 package with local profiles, optional GPU backends and isolated cache directories.",
+      "language": "",
+      "topics": [
+        "ai",
+        "cuda",
+        "deepfacelive-portable",
+        "deepfacelive-setup",
+        "face-swap",
+        "faceswap"
+      ],
+      "metrics": {
+        "stars": 20,
+        "forks": 0
+      },
+      "heat_score": 5.2,
+      "practical_score": 3.9,
+      "total_score": 4.62
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "discussion_url": "https://news.ycombinator.com/item?id=51071978",
+      "published_at": "2026-12-27 17:10",
+      "summary": "",
+      "metrics": {
+        "points": 26,
+        "comments": 5
       },
       "heat_score": 5.9,
       "practical_score": 3.0,
@@ -432,42 +556,149 @@
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "37800556-boop/alien-story-skill",
-      "url": "https://github.com/37800556-boop/alien-story-skill",
-      "published_at": "2026-12-26 12:37",
-      "summary": "外星人科普剧情带货 Skill。给出产品名，从功效、历史故事或冷知识切入，生成 2–3 分钟中文短剧。适用于 Codex、Claude Code 等 AI Agent。",
-      "language": "",
+      "title": "Leon-Ning-san/SimRegion",
+      "url": "https://github.com/Leon-Ning-san/SimRegion",
+      "published_at": "2026-12-27 12:39",
+      "summary": "免 Root 修改 Android SIM 国家码 · 适配 Android 17+ 与双卡安全还原 · 硬件规格书美学 + AI 原生审计 CLI | No-root SIM country ISO override for Android 17+ via Shizuku.",
+      "language": "Kotlin",
+      "topics": [
+        "ai-native",
+        "android",
+        "android-17",
+        "apk-security",
+        "carrier-config",
+        "dual-sim"
+      ],
+      "metrics": {
+        "stars": 19,
+        "forks": 0
+      },
+      "heat_score": 5.1,
+      "practical_score": 3.9,
+      "total_score": 4.56
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "noahmorriz/and-then-but",
+      "url": "https://github.com/noahmorriz/and-then-but",
+      "published_at": "2026-12-28 02:06",
+      "summary": "An agent skill that gives AI-written stories, videos and campaigns a real plot: but and therefore, never and then. The South Park rule.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "screenwriting",
+        "storytelling"
+      ],
+      "metrics": {
+        "stars": 18,
+        "forks": 4
+      },
+      "heat_score": 5.0,
+      "practical_score": 3.9,
+      "total_score": 4.5
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "essane2711/pa-agent-guide",
+      "url": "https://github.com/essane2711/pa-agent-guide",
+      "published_at": "2026-12-27 18:46",
+      "summary": "Complete cross-platform (macOS & Windows) Antigravity build guide for Pa, a real-time Gemini 4 Live desktop agent.",
+      "language": "HTML",
       "topics": [],
       "metrics": {
-        "stars": 17,
-        "forks": 7
+        "stars": 18,
+        "forks": 0
       },
-      "heat_score": 4.9,
+      "heat_score": 5.0,
       "practical_score": 3.9,
-      "total_score": 4.45
+      "total_score": 4.5
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "OpenAI announces proof of full BSD conjecture",
+      "url": "https://twitter.com/danintheory/status/2137083755848438014",
+      "discussion_url": "https://news.ycombinator.com/item?id=51072974",
+      "published_at": "2026-12-27 20:07",
+      "summary": "",
+      "metrics": {
+        "points": 26,
+        "comments": 2
+      },
+      "heat_score": 5.7,
+      "practical_score": 3.0,
+      "total_score": 4.49
     },
     {
       "category": "news",
       "source": "量子位",
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
-      "published_at": "2026-12-26 09:53",
-      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "published_at": "2026-12-27 12:32",
+      "summary": "神经网络只是通向AGI的「脚手架」吗？",
       "metrics": {},
       "heat_score": 4.8,
       "practical_score": 4.0,
       "total_score": 4.44
     },
     {
-      "category": "model",
-      "source": "Hugging Face",
-      "title": "litert-community/LFM3-VL-2B-LiteRT",
-      "url": "https://huggingface.co/litert-community/LFM3-VL-2B-LiteRT",
-      "published_at": "2026-12-27 08:41",
-      "summary": "pipeline: image-text-to-text",
+      "category": "news",
+      "source": "Hacker News",
+      "title": "OpenAI proves the non-rank part of BSD as well",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "discussion_url": "https://news.ycombinator.com/item?id=51071424",
+      "published_at": "2026-12-27 15:32",
+      "summary": "",
       "metrics": {
-        "likes": 5,
-        "downloads": 4059
+        "points": 20,
+        "comments": 5
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "ShieldBankerBridge26/canva-AI-2026-for-windows",
+      "url": "https://github.com/ShieldBankerBridge26/canva-AI-2026-for-windows",
+      "published_at": "2026-12-27 16:30",
+      "summary": "How to get canva 2026",
+      "language": "Python",
+      "topics": [
+        "brand-kit",
+        "canva",
+        "canva-app",
+        "canva-desktop",
+        "canva-export-tools",
+        "canva-free"
+      ],
+      "metrics": {
+        "stars": 28,
+        "forks": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "componentareagranary/davinci-resolve-studio21-ai",
+      "url": "https://github.com/componentareagranary/davinci-resolve-studio21-ai",
+      "published_at": "2026-12-27 16:30",
+      "summary": "How to get DaVinci Resolve",
+      "language": "Go",
+      "topics": [
+        "davinci-resolve-scripting"
+      ],
+      "metrics": {
+        "stars": 28,
+        "forks": 0
       },
       "heat_score": 5.6,
       "practical_score": 3.0,
@@ -478,145 +709,73 @@
       "source": "Hugging Face",
       "title": "CrowdGPT/Crowd-v1.7",
       "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
-      "published_at": "2026-12-27 08:41",
+      "published_at": "2026-12-28 08:47",
       "summary": "pipeline: text-generation",
       "metrics": {
         "likes": 4,
-        "downloads": 10658
+        "downloads": 13444
       },
       "heat_score": 5.5,
       "practical_score": 3.0,
       "total_score": 4.38
     },
     {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "discussion_url": "https://news.ycombinator.com/item?id=51068225",
-      "published_at": "2026-12-27 07:38",
-      "summary": "",
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "maternion/Muse-Glimmer-1.5-30B-IQ4R-QAT-Radiance",
+      "url": "https://huggingface.co/maternion/Muse-Glimmer-1.5-30B-IQ4R-QAT-Radiance",
+      "published_at": "2026-12-28 08:38",
+      "summary": "pipeline: image-text-to-text",
       "metrics": {
-        "points": 12,
-        "comments": 1
+        "likes": 5,
+        "downloads": 1195
       },
-      "heat_score": 4.6,
-      "practical_score": 3.9,
-      "total_score": 4.29
+      "heat_score": 5.5,
+      "practical_score": 3.0,
+      "total_score": 4.38
     },
     {
       "category": "model",
       "source": "Hugging Face",
       "title": "Hoedhud/GNNM_bumblecore_300m",
       "url": "https://huggingface.co/Hoedhud/GNNM_bumblecore_300m",
-      "published_at": "2026-12-27 08:44",
+      "published_at": "2026-12-28 08:49",
       "summary": "pipeline: text-generation",
       "metrics": {
         "likes": 3,
-        "downloads": 7030
+        "downloads": 7555
       },
-      "heat_score": 5.3,
+      "heat_score": 5.4,
       "practical_score": 3.0,
-      "total_score": 4.27
+      "total_score": 4.32
     },
     {
       "category": "model",
       "source": "Hugging Face",
-      "title": "aryai-Labs/aryai-cyber-flux",
-      "url": "https://huggingface.co/aryai-Labs/aryai-cyber-flux",
-      "published_at": "2026-12-27 08:45",
-      "summary": "pipeline: text-generation",
+      "title": "Xylolabs/DeepSeek-V4.1-Flash-1214-GGUF",
+      "url": "https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-GGUF",
+      "published_at": "2026-12-28 08:48",
+      "summary": "pipeline: image-text-to-text",
       "metrics": {
         "likes": 2,
-        "downloads": 8502
+        "downloads": 33308
       },
-      "heat_score": 5.2,
+      "heat_score": 5.4,
       "practical_score": 3.0,
-      "total_score": 4.21
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-      "url": "https://github.com/openpol-world/openpol",
-      "discussion_url": "https://news.ycombinator.com/item?id=51057625",
-      "published_at": "2026-12-26 13:06",
-      "summary": "",
-      "metrics": {
-        "points": 14,
-        "comments": 3
-      },
-      "heat_score": 5.1,
-      "practical_score": 3.0,
-      "total_score": 4.16
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
-      "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
-      "discussion_url": "https://news.ycombinator.com/item?id=51059460",
-      "published_at": "2026-12-26 18:14",
-      "summary": "",
-      "metrics": {
-        "points": 9,
-        "comments": 1
-      },
-      "heat_score": 4.3,
-      "practical_score": 3.9,
-      "total_score": 4.12
+      "total_score": 4.32
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "yeonseo-studio/hanbok-prompt-kit",
-      "url": "https://github.com/yeonseo-studio/hanbok-prompt-kit",
-      "published_at": "2026-12-26 19:14",
-      "summary": "Authentic Korean Hanbok & Joseon Palace AI Prompt Kit · 63 garments/props, 25 palace/hanok spaces, gat & anatomy guides, anti-confusion negatives, 11 samples, 5 YouTube reference links",
-      "language": "Python",
-      "topics": [
-        "ai-art",
-        "ai-video",
-        "hanbok",
-        "hanok",
-        "joseon",
-        "korean-culture"
-      ],
+      "title": "tuzuminami/symplect3d",
+      "url": "https://github.com/tuzuminami/symplect3d",
+      "published_at": "2026-12-27 09:39",
+      "summary": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
+      "language": "Rust",
+      "topics": [],
       "metrics": {
-        "stars": 18,
-        "forks": 1
-      },
-      "heat_score": 5.0,
-      "practical_score": 3.0,
-      "total_score": 4.1
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-      "url": "https://github.com/MuhammadSadiyev/zllm",
-      "discussion_url": "https://news.ycombinator.com/item?id=51066020",
-      "published_at": "2026-12-27 04:11",
-      "summary": "",
-      "metrics": {
-        "points": 10,
-        "comments": 0
-      },
-      "heat_score": 4.2,
-      "practical_score": 3.9,
-      "total_score": 4.07
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Faith leaders warn AI personhood would harm society",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "discussion_url": "https://news.ycombinator.com/item?id=51065582",
-      "published_at": "2026-12-27 03:36",
-      "summary": "",
-      "metrics": {
-        "points": 14,
-        "comments": 2
+        "stars": 17,
+        "forks": 0
       },
       "heat_score": 4.9,
       "practical_score": 3.0,
@@ -624,31 +783,43 @@
     },
     {
       "category": "news",
-      "source": "Hacker News",
-      "title": "How Coding with AI Made Me a Dumber Software Engineer",
-      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-      "discussion_url": "https://news.ycombinator.com/item?id=51066902",
-      "published_at": "2026-12-27 05:27",
-      "summary": "",
-      "metrics": {
-        "points": 15,
-        "comments": 0
-      },
-      "heat_score": 4.8,
-      "practical_score": 3.0,
-      "total_score": 3.99
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published_at": "2026-12-28 03:32",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "metrics": {},
+      "heat_score": 4.0,
+      "practical_score": 3.9,
+      "total_score": 3.96
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "AI writes code, so I started writing books",
-      "url": "https://beekmann.substack.com/p/writing-books",
-      "discussion_url": "https://news.ycombinator.com/item?id=51061155",
-      "published_at": "2026-12-26 22:07",
+      "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51078979",
+      "published_at": "2026-12-28 06:35",
       "summary": "",
       "metrics": {
-        "points": 9,
-        "comments": 2
+        "points": 10,
+        "comments": 3
+      },
+      "heat_score": 4.7,
+      "practical_score": 3.0,
+      "total_score": 3.94
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "discussion_url": "https://news.ycombinator.com/item?id=51074967",
+      "published_at": "2026-12-27 23:42",
+      "summary": "",
+      "metrics": {
+        "points": 12,
+        "comments": 0
       },
       "heat_score": 4.5,
       "practical_score": 3.0,
@@ -657,42 +828,18 @@
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "How Did Tech Companies Show Us How We Should Use A.I. In 2026?",
-      "url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51064712",
-      "published_at": "2026-12-27 02:31",
+      "title": "Security in the Age of AI – Communications of the ACM",
+      "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51069030",
+      "published_at": "2026-12-27 09:19",
       "summary": "",
       "metrics": {
         "points": 9,
-        "comments": 1
+        "comments": 0
       },
-      "heat_score": 4.3,
+      "heat_score": 4.1,
       "practical_score": 3.0,
-      "total_score": 3.72
-    },
-    {
-      "category": "news",
-      "source": "TechCrunch AI",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "published_at": "2026-12-27 05:30",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "metrics": {},
-      "heat_score": 4.0,
-      "practical_score": 3.0,
-      "total_score": 3.55
-    },
-    {
-      "category": "news",
-      "source": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "published_at": "2026-12-27 02:25",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "metrics": {},
-      "heat_score": 4.0,
-      "practical_score": 3.0,
-      "total_score": 3.55
+      "total_score": 3.6
     }
   ]
 }
