@@ -1,13 +1,13 @@
 {
-  "date_beijing": "2026-12-29",
-  "generated_at_beijing": "2026-12-29 09:15",
+  "date_beijing": "2026-12-30",
+  "generated_at_beijing": "2026-12-30 08:47",
   "window_hours": 24,
-  "window_start_beijing": "2026-12-28 09:15",
-  "total": 50,
+  "window_start_beijing": "2026-12-29 08:47",
+  "total": 64,
   "counts": {
-    "news": 25,
     "open_source": 20,
-    "model": 5
+    "news": 25,
+    "model": 19
   },
   "source_status": [
     {
@@ -28,7 +28,7 @@
     {
       "source": "Google AI 官方",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "source": "NVIDIA 官方博客",
@@ -53,191 +53,279 @@
     {
       "source": "Hacker News",
       "ok": true,
-      "count": 23
+      "count": 32
     },
     {
       "source": "GitHub",
       "ok": true,
-      "count": 20
+      "count": 26
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "count": 5
+      "count": 20
     }
   ],
   "items": [
     {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "discussion_url": "https://news.ycombinator.com/item?id=51080837",
-      "published_at": "2026-12-28 10:32",
-      "summary": "",
-      "metrics": {
-        "points": 2894,
-        "comments": 758
-      },
-      "heat_score": 10.0,
-      "practical_score": 3.0,
-      "total_score": 6.85
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "discussion_url": "https://news.ycombinator.com/item?id=51086611",
-      "published_at": "2026-12-28 20:36",
-      "summary": "",
-      "metrics": {
-        "points": 1806,
-        "comments": 527
-      },
-      "heat_score": 10.0,
-      "practical_score": 3.0,
-      "total_score": 6.85
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51086663",
-      "published_at": "2026-12-28 20:39",
-      "summary": "",
-      "metrics": {
-        "points": 376,
-        "comments": 177
-      },
-      "heat_score": 9.9,
-      "practical_score": 3.0,
-      "total_score": 6.79
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "discussion_url": "https://news.ycombinator.com/item?id=51093899",
-      "published_at": "2026-12-29 04:39",
-      "summary": "",
-      "metrics": {
-        "points": 376,
-        "comments": 77
-      },
-      "heat_score": 9.6,
-      "practical_score": 3.0,
-      "total_score": 6.63
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "url": "https://news.ycombinator.com/item?id=51080871",
-      "discussion_url": "https://news.ycombinator.com/item?id=51080871",
-      "published_at": "2026-12-28 10:37",
-      "summary": "",
-      "metrics": {
-        "points": 335,
-        "comments": 107
-      },
-      "heat_score": 9.6,
-      "practical_score": 3.0,
-      "total_score": 6.63
-    },
-    {
       "category": "open_source",
       "source": "GitHub",
-      "title": "ItIsCuthNotCup/bloodbag",
-      "url": "https://github.com/ItIsCuthNotCup/bloodbag",
-      "published_at": "2026-12-29 00:13",
-      "summary": "One safe, open-source Agent Skill & Plugin that reconfigures any coding agent (Antigravity, Claude Code, Codex, Cursor, OpenCode) to default to the Blood language and SHA-256-verified Blood CLI tools from blood.so",
-      "language": "Python",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "published_at": "2026-12-29 17:47",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
       "topics": [
-        "agent-skills",
         "ai-agents",
-        "antigravity",
-        "blood-lang",
-        "claude-code",
-        "cli"
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron"
       ],
       "metrics": {
-        "stars": 29,
-        "forks": 1
+        "stars": 2068,
+        "forks": 41
       },
-      "heat_score": 5.7,
-      "practical_score": 7.5,
-      "total_score": 6.51
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "starl3xx/ethical-genealogy-agent-kit",
-      "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
-      "published_at": "2026-12-28 11:33",
-      "summary": "Plugin for Claude Code and Grok Bot, and open-source kit for ethical AI genealogy research: a setup page with free archive keys, a human desk with ready searches for 62 archives, handwriting review, a multi-agent coordinator, a Library of Congress bridge, privacy guards for living people, and option",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "archival-research",
-        "claude-code",
-        "claude-code-plugin",
-        "codex"
-      ],
-      "metrics": {
-        "stars": 45,
-        "forks": 3
-      },
-      "heat_score": 6.3,
+      "heat_score": 10.0,
       "practical_score": 6.6,
-      "total_score": 6.44
+      "total_score": 8.47
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "kathaleenprahm/Sentinel-edr-lite",
-      "url": "https://github.com/kathaleenprahm/Sentinel-edr-lite",
-      "published_at": "2026-12-29 00:19",
-      "summary": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
+      "title": "R44VC0RP/bleed",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "published_at": "2026-12-29 22:47",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "language": "",
       "topics": [
-        "behavioral-detection",
-        "blue-team",
-        "cybersecurity",
-        "edr",
-        "endpoint-security",
-        "endpoint-security-desktop"
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
       ],
       "metrics": {
         "stars": 220,
-        "forks": 25
+        "forks": 13
       },
       "heat_score": 8.5,
-      "practical_score": 3.9,
-      "total_score": 6.43
+      "practical_score": 5.7,
+      "total_score": 7.24
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51104266",
+      "published_at": "2026-12-29 22:34",
+      "summary": "",
+      "metrics": {
+        "points": 212,
+        "comments": 77
+      },
+      "heat_score": 9.0,
+      "practical_score": 4.8,
+      "total_score": 7.11
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "kathaleenprahm/ai-secret-guard",
-      "url": "https://github.com/kathaleenprahm/ai-secret-guard",
-      "published_at": "2026-12-28 22:35",
-      "summary": "Local security scanner & hardener that detects exposed API keys, MCP/AI agent configs, and hardens file ACLs against infostealers.",
+      "title": "elsyegvirre/TokenPulse",
+      "url": "https://github.com/elsyegvirre/TokenPulse",
+      "published_at": "2026-12-29 19:58",
+      "summary": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
       "language": "",
       "topics": [
-        "ai-security",
+        "ai-agents",
+        "anthropic",
         "cli",
         "cli-tool",
-        "devsecops",
-        "hardening",
-        "infosec"
+        "cost-tracking",
+        "developer-tools"
+      ],
+      "metrics": {
+        "stars": 174,
+        "forks": 0
+      },
+      "heat_score": 8.1,
+      "practical_score": 5.7,
+      "total_score": 7.02
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51102198",
+      "published_at": "2026-12-29 19:37",
+      "summary": "",
+      "metrics": {
+        "points": 689,
+        "comments": 389
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51098769",
+      "published_at": "2026-12-29 12:13",
+      "summary": "",
+      "metrics": {
+        "points": 457,
+        "comments": 232
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "discussion_url": "https://news.ycombinator.com/item?id=51101985",
+      "published_at": "2026-12-29 19:12",
+      "summary": "",
+      "metrics": {
+        "points": 623,
+        "comments": 243
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "discussion_url": "https://news.ycombinator.com/item?id=51107845",
+      "published_at": "2026-12-30 02:35",
+      "summary": "",
+      "metrics": {
+        "points": 612,
+        "comments": 266
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "elsyegvirre/ClipBrain",
+      "url": "https://github.com/elsyegvirre/ClipBrain",
+      "published_at": "2026-12-29 20:10",
+      "summary": "AI-powered clipboard manager that runs 100% locally. Fix grammar, extract data, translate, and format text with one hotkey.",
+      "language": "",
+      "topics": [
+        "clipboard-manager",
+        "clipboard-manager-pro",
+        "clipboard-managers",
+        "hotkeys",
+        "local-llm",
+        "offline-ai"
+      ],
+      "metrics": {
+        "stars": 166,
+        "forks": 0
+      },
+      "heat_score": 8.1,
+      "practical_score": 4.8,
+      "total_score": 6.62
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "rileycx/better-microcopy",
+      "url": "https://github.com/rileycx/better-microcopy",
+      "published_at": "2026-12-29 10:06",
+      "summary": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 246,
+        "forks": 4
+      },
+      "heat_score": 8.6,
+      "practical_score": 3.9,
+      "total_score": 6.49
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "elsyegvirre/claw-shield",
+      "url": "https://github.com/elsyegvirre/claw-shield",
+      "published_at": "2026-12-29 17:53",
+      "summary": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "llm",
+        "sandbox"
+      ],
+      "metrics": {
+        "stars": 117,
+        "forks": 0
+      },
+      "heat_score": 7.6,
+      "practical_score": 4.8,
+      "total_score": 6.34
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Keven-Crick/hardwire",
+      "url": "https://github.com/Keven-Crick/hardwire",
+      "published_at": "2026-12-29 13:40",
+      "summary": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agent",
+        "arduino",
+        "breadboard",
+        "electronics",
+        "embedded"
+      ],
+      "metrics": {
+        "stars": 104,
+        "forks": 11
+      },
+      "heat_score": 7.4,
+      "practical_score": 4.8,
+      "total_score": 6.23
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Aero-by-AI/demiurge",
+      "url": "https://github.com/Aero-by-AI/demiurge",
+      "published_at": "2026-12-29 14:37",
+      "summary": "Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against random pieces. A debugger for the inside of a model, in C++, no GPU needed.",
+      "language": "C++",
+      "topics": [
+        "cpp",
+        "cpu-inference",
+        "gguf",
+        "inference-engine",
+        "interpretability",
+        "llama-cpp"
       ],
       "metrics": {
         "stars": 35,
-        "forks": 20
+        "forks": 3
       },
       "heat_score": 5.9,
       "practical_score": 6.6,
@@ -246,54 +334,169 @@
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51091536",
-      "published_at": "2026-12-29 02:06",
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51099528",
+      "published_at": "2026-12-29 13:47",
       "summary": "",
       "metrics": {
-        "points": 143,
-        "comments": 24
+        "points": 154,
+        "comments": 81
       },
-      "heat_score": 8.2,
+      "heat_score": 8.8,
       "practical_score": 3.0,
-      "total_score": 5.86
+      "total_score": 6.19
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Time for Anthropic to Build the Tower",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51081568",
-      "published_at": "2026-12-28 11:57",
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "url": "https://news.ycombinator.com/item?id=51104172",
+      "discussion_url": "https://news.ycombinator.com/item?id=51104172",
+      "published_at": "2026-12-29 22:28",
       "summary": "",
       "metrics": {
-        "points": 60,
-        "comments": 59
+        "points": 66,
+        "comments": 61
       },
-      "heat_score": 7.9,
+      "heat_score": 8.0,
+      "practical_score": 3.9,
+      "total_score": 6.16
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "discussion_url": "https://news.ycombinator.com/item?id=51101800",
+      "published_at": "2026-12-29 18:49",
+      "summary": "",
+      "metrics": {
+        "points": 184,
+        "comments": 46
+      },
+      "heat_score": 8.7,
       "practical_score": 3.0,
-      "total_score": 5.7
+      "total_score": 6.13
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "discussion_url": "https://news.ycombinator.com/item?id=51101734",
+      "published_at": "2026-12-29 18:41",
+      "summary": "",
+      "metrics": {
+        "points": 73,
+        "comments": 114
+      },
+      "heat_score": 8.6,
+      "practical_score": 3.0,
+      "total_score": 6.08
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "Wishenintrigue/cursor-pro-unlocker",
-      "url": "https://github.com/Wishenintrigue/cursor-pro-unlocker",
-      "published_at": "2026-12-28 10:09",
-      "summary": "Cursor Pro Unlocker 2026 — Cursor Pro Unlocker resets the Cursor Pro trial on Windows so you can keep using the AI code editor's Pro features for free. Page updated 29 December 2026.",
+      "title": "hilligy262/ai-secret-guard",
+      "url": "https://github.com/hilligy262/ai-secret-guard",
+      "published_at": "2026-12-29 21:03",
+      "summary": "🔐 Ultra-fast CLI and Git pre-commit scanner that prevents AI API keys, LLM tokens, and high-entropy secrets from leaking into repositories and CI/CD pipelines.",
       "language": "",
       "topics": [
-        "ai-code-editor",
-        "cursor",
-        "cursor-ai",
-        "cursor-free",
-        "cursor-free-vip",
-        "cursor-ide"
+        "ai-security",
+        "devsecops",
+        "llm-security",
+        "secret-detectio"
       ],
       "metrics": {
-        "stars": 83,
-        "forks": 2
+        "stars": 78,
+        "forks": 0
+      },
+      "heat_score": 7.0,
+      "practical_score": 4.8,
+      "total_score": 6.01
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "litert-community/gemma-4-12B-it-litert-lm",
+      "url": "https://huggingface.co/litert-community/gemma-4-12B-it-litert-lm",
+      "published_at": "2026-12-30 08:38",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 78,
+        "downloads": 33727
+      },
+      "heat_score": 8.4,
+      "practical_score": 3.0,
+      "total_score": 5.97
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "upperlayershed38/osu-aim-assist-free",
+      "url": "https://github.com/upperlayershed38/osu-aim-assist-free",
+      "published_at": "2026-12-29 22:56",
+      "summary": "Osu Aim Assist Free — Precision Tracking Tool for Windows PC 2026 — Free osu aim assist tool for Windows 10/11 with adjustable assist strength, tracking drills and session stats. Download the portable build and practice on any osu map. Page updated 30 December 2026.",
+      "language": "",
+      "topics": [
+        "aim-trainer",
+        "aim-training",
+        "osu",
+        "osu-aim-assist-free"
+      ],
+      "metrics": {
+        "stars": 68,
+        "forks": 0
+      },
+      "heat_score": 6.8,
+      "practical_score": 4.8,
+      "total_score": 5.9
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "frankchu91/elemental-agent-skills",
+      "url": "https://github.com/frankchu91/elemental-agent-skills",
+      "published_at": "2026-12-29 08:56",
+      "summary": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "design-principles",
+        "empirical-research"
+      ],
+      "metrics": {
+        "stars": 106,
+        "forks": 20
+      },
+      "heat_score": 7.5,
+      "practical_score": 3.9,
+      "total_score": 5.88
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "zhengxinlan1995-code/Atelier-Canvas",
+      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+      "published_at": "2026-12-29 22:13",
+      "summary": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "canvas",
+        "creative-tools",
+        "image-generation",
+        "infinite-canvas",
+        "mcp"
+      ],
+      "metrics": {
+        "stars": 80,
+        "forks": 28
       },
       "heat_score": 7.1,
       "practical_score": 3.9,
@@ -302,475 +505,531 @@
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "AI will go down as the worst invention by humankind",
-      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51087197",
-      "published_at": "2026-12-28 21:25",
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "discussion_url": "https://news.ycombinator.com/item?id=51105698",
+      "published_at": "2026-12-30 00:08",
       "summary": "",
       "metrics": {
-        "points": 51,
-        "comments": 53
+        "points": 93,
+        "comments": 16
       },
-      "heat_score": 7.7,
+      "heat_score": 7.6,
       "practical_score": 3.0,
-      "total_score": 5.59
+      "total_score": 5.53
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "una/unslop-ui",
+      "url": "https://github.com/una/unslop-ui",
+      "published_at": "2026-12-30 00:27",
+      "summary": "A skill with 50 checks for finding and fixing what makes an interface look AI-generated",
+      "language": "",
+      "topics": [],
+      "metrics": {
+        "stars": 119,
+        "forks": 6
+      },
+      "heat_score": 7.6,
+      "practical_score": 3.0,
+      "total_score": 5.53
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
-      "discussion_url": "https://news.ycombinator.com/item?id=51081563",
-      "published_at": "2026-12-28 11:56",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "discussion_url": "https://news.ycombinator.com/item?id=51108219",
+      "published_at": "2026-12-30 03:02",
       "summary": "",
       "metrics": {
-        "points": 59,
-        "comments": 35
+        "points": 82,
+        "comments": 20
       },
       "heat_score": 7.5,
       "practical_score": 3.0,
       "total_score": 5.47
     },
     {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "kromminga15-prog/Claude-Live-Status",
-      "url": "https://github.com/kromminga15-prog/Claude-Live-Status",
-      "published_at": "2026-12-28 15:52",
-      "summary": "A live side panel for Claude Code: usage limits, agents at work, steps, project pictures and a road map. English and German.",
-      "language": "TypeScript",
-      "topics": [],
-      "metrics": {
-        "stars": 60,
-        "forks": 5
-      },
-      "heat_score": 6.7,
-      "practical_score": 3.9,
-      "total_score": 5.44
-    },
-    {
-      "category": "model",
-      "source": "Hugging Face",
-      "title": "lodestones/kromoss-artist-embeddings",
-      "url": "https://huggingface.co/lodestones/kromoss-artist-embeddings",
-      "published_at": "2026-12-29 09:13",
-      "summary": "pipeline: 未标注",
-      "metrics": {
-        "likes": 37,
-        "downloads": 0
-      },
-      "heat_score": 7.3,
-      "practical_score": 3.0,
-      "total_score": 5.37
-    },
-    {
       "category": "news",
       "source": "Google AI 官方",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "published_at": "2026-12-29 00:00",
-      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_at": "2026-12-29 23:00",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "metrics": {},
       "heat_score": 5.6,
       "practical_score": 5.0,
       "total_score": 5.33
     },
     {
+      "category": "news",
+      "source": "Google AI 官方",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "2026-12-29 23:00",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "metrics": {},
+      "heat_score": 5.6,
+      "practical_score": 5.0,
+      "total_score": 5.33
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "discussion_url": "https://news.ycombinator.com/item?id=51102137",
+      "published_at": "2026-12-29 19:30",
+      "summary": "",
+      "metrics": {
+        "points": 46,
+        "comments": 4
+      },
+      "heat_score": 6.5,
+      "practical_score": 3.9,
+      "total_score": 5.33
+    },
+    {
       "category": "open_source",
       "source": "GitHub",
-      "title": "tylerscott-scott/nodehq",
-      "url": "https://github.com/tylerscott-scott/nodehq",
-      "published_at": "2026-12-28 12:12",
-      "summary": "Glacier-glass dashboard to monitor and control your Tailscale devices, local AI servers, terminals, and files from desktop or phone.",
-      "language": "Python",
+      "title": "foxn2000/stratum",
+      "url": "https://github.com/foxn2000/stratum",
+      "published_at": "2026-12-29 15:44",
+      "summary": "Reasoning-first desktop inspector and analyzer for AI coding agent trajectories (Rust + Tauri v2, macOS / Windows / Linux)",
+      "language": "Rust",
       "topics": [
-        "dashboard",
-        "fastapi",
-        "homelab",
-        "local-ai",
-        "python",
-        "self-hosted"
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "huggingface",
+        "opencode",
+        "rust"
       ],
       "metrics": {
-        "stars": 49,
-        "forks": 7
+        "stars": 54,
+        "forks": 1
       },
-      "heat_score": 6.4,
+      "heat_score": 6.5,
       "practical_score": 3.9,
-      "total_score": 5.28
+      "total_score": 5.33
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "Cookiebubba/Overclock.js",
-      "url": "https://github.com/Cookiebubba/Overclock.js",
-      "published_at": "2026-12-29 01:28",
-      "summary": "Rust WASM core game engine that serves as significant groundwork for your agents.",
-      "language": "JavaScript",
-      "topics": [],
+      "title": "lingobuilds/cera",
+      "url": "https://github.com/lingobuilds/cera",
+      "published_at": "2026-12-29 19:52",
+      "summary": "Local shared memory for MCP agents with a compact project index, searchable archives and task handoffs.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "mcp"
+      ],
       "metrics": {
-        "stars": 46,
-        "forks": 4
+        "stars": 18,
+        "forks": 5
       },
-      "heat_score": 6.3,
-      "practical_score": 3.9,
-      "total_score": 5.22
+      "heat_score": 5.0,
+      "practical_score": 5.7,
+      "total_score": 5.31
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "discussion_url": "https://news.ycombinator.com/item?id=51099141",
+      "published_at": "2026-12-29 13:03",
+      "summary": "",
+      "metrics": {
+        "points": 80,
+        "comments": 1
+      },
+      "heat_score": 7.1,
+      "practical_score": 3.0,
+      "total_score": 5.26
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "published_at": "2026-12-29 14:47",
+      "summary": "国产算力快速适配",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 5.8,
+      "total_score": 5.25
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "published_at": "2026-12-29 11:17",
+      "summary": "教机器人新本领，只需三步",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 5.8,
+      "total_score": 5.25
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "Aligned-Institute/owasp-llm-procurement-checklist",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "published_at": "2026-12-29 01:55",
-      "summary": "Open-source OWASP LLM Top 10 v2.0, NIST AI 600-1 & Cyber Insurance AI vendor security procurement kit + Python CLI scorer.",
-      "language": "Python",
+      "title": "Aldapratama17/bugbounty-skillpack",
+      "url": "https://github.com/Aldapratama17/bugbounty-skillpack",
+      "published_at": "2026-12-29 19:44",
+      "summary": "Open-source bug bounty methodology skill pack for AI agents (Hermes / Claude Code). Rules of engagement + 14 sanitized skills. Authorized testing only.",
+      "language": "Shell",
       "topics": [],
       "metrics": {
-        "stars": 21,
-        "forks": 4
+        "stars": 25,
+        "forks": 11
       },
-      "heat_score": 5.2,
+      "heat_score": 5.5,
       "practical_score": 4.8,
-      "total_score": 5.02
+      "total_score": 5.19
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51106096",
+      "published_at": "2026-12-30 00:35",
+      "summary": "",
+      "metrics": {
+        "points": 41,
+        "comments": 0
+      },
+      "heat_score": 6.1,
+      "practical_score": 3.9,
+      "total_score": 5.11
     },
     {
       "category": "open_source",
       "source": "GitHub",
-      "title": "danromero/shipyard",
-      "url": "https://github.com/danromero/shipyard",
-      "published_at": "2026-12-28 09:47",
-      "summary": "Ship iOS apps to TestFlight from your Mac, by hand or with an agent.",
-      "language": "Swift",
+      "title": "shardboatswaincabin/Rob-Run-External-Cheat-2026-ESP-WallHack-Aimbot",
+      "url": "https://github.com/shardboatswaincabin/Rob-Run-External-Cheat-2026-ESP-WallHack-Aimbot",
+      "published_at": "2026-12-30 00:47",
+      "summary": "Rob Run External Cheat 2026: ESP, WallHack, Aimbot",
+      "language": "",
+      "topics": [
+        "rob-run-cheat-esp",
+        "rob-run-cheat-overlay",
+        "rob-run-cheat-pro",
+        "rob-run-cheat-save-editor",
+        "rob-run-cheat-script",
+        "rob-run-cheat-updated"
+      ],
+      "metrics": {
+        "stars": 59,
+        "forks": 4
+      },
+      "heat_score": 6.6,
+      "practical_score": 3.0,
+      "total_score": 4.98
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Dipeshkrydv/deepx-jarvis",
+      "url": "https://github.com/Dipeshkrydv/deepx-jarvis",
+      "published_at": "2026-12-29 13:07",
+      "summary": "DeepX Jarvis v4.6.3 - Android AI Voice & Screen Companion with 6 Blender 3D companions, Gemini Live Audio, universal voice tap, and MCP bridge",
+      "language": "Kotlin",
       "topics": [],
       "metrics": {
-        "stars": 32,
-        "forks": 7
+        "stars": 31,
+        "forks": 16
       },
       "heat_score": 5.8,
       "practical_score": 3.9,
       "total_score": 4.95
     },
     {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "AIRnakman/ai-benchmarking",
-      "url": "https://github.com/AIRnakman/ai-benchmarking",
-      "published_at": "2026-12-28 09:20",
-      "summary": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways",
-      "language": "HTML",
-      "topics": [],
-      "metrics": {
-        "stars": 18,
-        "forks": 0
-      },
-      "heat_score": 5.0,
-      "practical_score": 4.8,
-      "total_score": 4.91
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "justbiar/clue",
-      "url": "https://github.com/justbiar/clue",
-      "published_at": "2026-12-28 19:17",
-      "summary": "See, edit and wire the Markdown files your Claude agents read. A live map for CLAUDE.md, AGENTS.md and rules. Local, native macOS, zero dependencies.",
-      "language": "JavaScript",
-      "topics": [
-        "agents-md",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-md",
-        "developer-tools"
-      ],
-      "metrics": {
-        "stars": 18,
-        "forks": 4
-      },
-      "heat_score": 5.0,
-      "practical_score": 4.8,
-      "total_score": 4.91
-    },
-    {
       "category": "model",
       "source": "Hugging Face",
-      "title": "MohamedAhmedAE/llava-medical-8B-clip-vit-stage2",
-      "url": "https://huggingface.co/MohamedAhmedAE/llava-medical-8B-clip-vit-stage2",
-      "published_at": "2026-12-29 09:13",
+      "title": "DatPySci/MyModels",
+      "url": "https://huggingface.co/DatPySci/MyModels",
+      "published_at": "2026-12-30 08:35",
       "summary": "pipeline: 未标注",
       "metrics": {
-        "likes": 6,
-        "downloads": 4098
+        "likes": 13,
+        "downloads": 0
       },
-      "heat_score": 5.7,
+      "heat_score": 5.8,
       "practical_score": 3.9,
-      "total_score": 4.89
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-      "discussion_url": "https://news.ycombinator.com/item?id=51081490",
-      "published_at": "2026-12-28 11:46",
-      "summary": "",
-      "metrics": {
-        "points": 42,
-        "comments": 5
-      },
-      "heat_score": 6.4,
-      "practical_score": 3.0,
-      "total_score": 4.87
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "RedClaw, an open-source red team for AI agents",
-      "url": "https://github.com/1clawAI/redclaw",
-      "discussion_url": "https://news.ycombinator.com/item?id=51093775",
-      "published_at": "2026-12-29 04:32",
-      "summary": "",
-      "metrics": {
-        "points": 12,
-        "comments": 3
-      },
-      "heat_score": 4.9,
-      "practical_score": 4.8,
-      "total_score": 4.86
-    },
-    {
-      "category": "news",
-      "source": "量子位",
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
-      "published_at": "2026-12-28 15:02",
-      "summary": "成本节省率最高达66.5%",
-      "metrics": {},
-      "heat_score": 4.8,
-      "practical_score": 4.9,
-      "total_score": 4.85
-    },
-    {
-      "category": "news",
-      "source": "量子位",
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "published_at": "2026-12-28 10:58",
-      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "metrics": {},
-      "heat_score": 4.8,
-      "practical_score": 4.9,
-      "total_score": 4.85
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "mihozip/campus-cctv-hub",
-      "url": "https://github.com/mihozip/campus-cctv-hub",
-      "published_at": "2026-12-28 10:47",
-      "summary": "開源校園多主機標準 RTSP 監視器整合大屏 (WebRTC/MSE + 本機免費 AI 人車異動偵測 + 網頁 IP 設定精靈 + AI Agent 自動部署)",
-      "language": "JavaScript",
-      "topics": [
-        "campus-security",
-        "cctv",
-        "go2rtc",
-        "mediapipe",
-        "motion-detection",
-        "nvr"
-      ],
-      "metrics": {
-        "stars": 27,
-        "forks": 9
-      },
-      "heat_score": 5.6,
-      "practical_score": 3.9,
-      "total_score": 4.83
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "MarcelinoBudiman/make-disney-animation",
-      "url": "https://github.com/MarcelinoBudiman/make-disney-animation",
-      "published_at": "2026-12-28 11:03",
-      "summary": "AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js",
-      "language": "",
-      "topics": [],
-      "metrics": {
-        "stars": 25,
-        "forks": 2
-      },
-      "heat_score": 5.5,
-      "practical_score": 3.9,
-      "total_score": 4.78
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "ESRHENG/ai-science-studio",
-      "url": "https://github.com/ESRHENG/ai-science-studio",
-      "published_at": "2026-12-28 09:38",
-      "summary": "AI 科普短剧工作室 · 给一个话题，生成有出处的剧本、分镜、视频提示词、字幕和剪辑表，支持离线文字试映与局部补拍。本版新增功能与《车轮》示例原创作者 Keane（@esrhengwu）",
-      "language": "Python",
-      "topics": [],
-      "metrics": {
-        "stars": 43,
-        "forks": 9
-      },
-      "heat_score": 6.2,
-      "practical_score": 3.0,
-      "total_score": 4.76
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "AI is becoming a second brain at the expense of your first one",
-      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51094216",
-      "published_at": "2026-12-29 05:00",
-      "summary": "",
-      "metrics": {
-        "points": 25,
-        "comments": 10
-      },
-      "heat_score": 6.1,
-      "practical_score": 3.0,
-      "total_score": 4.71
-    },
-    {
-      "category": "model",
-      "source": "Hugging Face",
-      "title": "realrebelai/Kreamagine_LoRA",
-      "url": "https://huggingface.co/realrebelai/Kreamagine_LoRA",
-      "published_at": "2026-12-29 09:07",
-      "summary": "pipeline: 未标注",
-      "metrics": {
-        "likes": 12,
-        "downloads": 76
-      },
-      "heat_score": 6.0,
-      "practical_score": 3.0,
-      "total_score": 4.65
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "rakazobot/bloodbot",
-      "url": "https://github.com/rakazobot/bloodbot",
-      "published_at": "2026-12-28 21:18",
-      "summary": "BloodBot — A native macOS AI assistant built in Blood with Metal. An experimental client for Rakazo, a self-hosted Grok Bot alternative.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-assistant",
-        "bloodbot",
-        "macos",
-        "rakazo",
-        "self-hosted"
-      ],
-      "metrics": {
-        "stars": 20,
-        "forks": 0
-      },
-      "heat_score": 5.2,
-      "practical_score": 3.9,
-      "total_score": 4.62
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "kesusugar/turntable-person",
-      "url": "https://github.com/kesusugar/turntable-person",
-      "published_at": "2026-12-29 00:30",
-      "summary": "Make a game-ready person (Godot GLB: bones, motions, 14 expressions, blink + far version) from two turntable videos — a portable agent skill for any repository.",
-      "language": "Python",
-      "topics": [],
-      "metrics": {
-        "stars": 18,
-        "forks": 0
-      },
-      "heat_score": 5.0,
-      "practical_score": 3.9,
-      "total_score": 4.5
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "iskandarputra/agents_office",
-      "url": "https://github.com/iskandarputra/agents_office",
-      "published_at": "2026-12-28 09:56",
-      "summary": "A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents work at real desks, wave when they need approval, and get coffee from a humanoid robot.",
-      "language": "JavaScript",
-      "topics": [
-        "3d",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "developer-tools"
-      ],
-      "metrics": {
-        "stars": 16,
-        "forks": 3
-      },
-      "heat_score": 4.9,
-      "practical_score": 3.9,
-      "total_score": 4.45
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "hirdayj/skybreak",
-      "url": "https://github.com/hirdayj/skybreak",
-      "published_at": "2026-12-28 12:28",
-      "summary": "A voice agent for your Mac, wired straight into Chrome.",
-      "language": "Swift",
-      "topics": [],
-      "metrics": {
-        "stars": 16,
-        "forks": 1
-      },
-      "heat_score": 4.9,
-      "practical_score": 3.9,
-      "total_score": 4.45
-    },
-    {
-      "category": "news",
-      "source": "量子位",
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
-      "published_at": "2026-12-28 15:32",
-      "summary": "巨头集体拉闸",
-      "metrics": {},
-      "heat_score": 4.8,
-      "practical_score": 4.0,
-      "total_score": 4.44
-    },
-    {
-      "category": "open_source",
-      "source": "GitHub",
-      "title": "yangdongwei193/idea-to-hardware",
-      "url": "https://github.com/yangdongwei193/idea-to-hardware",
-      "published_at": "2026-12-28 11:35",
-      "summary": "从想法到实物 · AI 硬件打样全链路 Skill（乐鑫 + 嘉立创 + Xometry + 拓竹）",
-      "language": "",
-      "topics": [],
-      "metrics": {
-        "stars": 27,
-        "forks": 5
-      },
-      "heat_score": 5.6,
-      "practical_score": 3.0,
-      "total_score": 4.43
+      "total_score": 4.95
     },
     {
       "category": "model",
       "source": "Hugging Face",
       "title": "CrowdGPT/Crowd-v1.7",
       "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
-      "published_at": "2026-12-29 09:15",
+      "published_at": "2026-12-30 08:46",
       "summary": "pipeline: text-generation",
       "metrics": {
-        "likes": 4,
-        "downloads": 16147
+        "likes": 15,
+        "downloads": 19111
+      },
+      "heat_score": 6.5,
+      "practical_score": 3.0,
+      "total_score": 4.93
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "ihong-he/ai-couple-space",
+      "url": "https://github.com/ihong-he/ai-couple-space",
+      "published_at": "2026-12-29 14:40",
+      "summary": "基于 Muse 搭建的赛博女友系统，数据实时同步，拥有完整的人际圈",
+      "language": "",
+      "topics": [],
+      "metrics": {
+        "stars": 49,
+        "forks": 7
+      },
+      "heat_score": 6.4,
+      "practical_score": 3.0,
+      "total_score": 4.87
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "kkmookhey/outpace",
+      "url": "https://github.com/kkmookhey/outpace",
+      "published_at": "2026-12-29 12:07",
+      "summary": "Field guide, indicators, a log scanner and Claude skills for AI-orchestrated (machine-speed) intrusions, from real incident response",
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "claude-skills",
+        "detection-engineering",
+        "dfir",
+        "incident-response",
+        "ioc"
+      ],
+      "metrics": {
+        "stars": 48,
+        "forks": 12
+      },
+      "heat_score": 6.4,
+      "practical_score": 3.0,
+      "total_score": 4.87
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Arko007/Zenyx-Sangam-Base",
+      "url": "https://huggingface.co/Arko007/Zenyx-Sangam-Base",
+      "published_at": "2026-12-30 08:46",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 20,
+        "downloads": 0
+      },
+      "heat_score": 6.4,
+      "practical_score": 3.0,
+      "total_score": 4.87
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Yozamoskyi/46cb1aee1a6c4ed5",
+      "url": "https://huggingface.co/Yozamoskyi/46cb1aee1a6c4ed5",
+      "published_at": "2026-12-30 08:47",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 19,
+        "downloads": 0
+      },
+      "heat_score": 6.3,
+      "practical_score": 3.0,
+      "total_score": 4.82
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "resiondy/moe-1.4b-v2-state",
+      "url": "https://huggingface.co/resiondy/moe-1.4b-v2-state",
+      "published_at": "2026-12-30 08:36",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 19,
+        "downloads": 0
+      },
+      "heat_score": 6.3,
+      "practical_score": 3.0,
+      "total_score": 4.82
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "The Real AI Misalignment Problem Is Capitalism",
+      "url": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
+      "discussion_url": "https://news.ycombinator.com/item?id=51109385",
+      "published_at": "2026-12-30 04:24",
+      "summary": "",
+      "metrics": {
+        "points": 19,
+        "comments": 4
+      },
+      "heat_score": 5.5,
+      "practical_score": 3.9,
+      "total_score": 4.78
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "icarus112/kaufman-runs",
+      "url": "https://huggingface.co/icarus112/kaufman-runs",
+      "published_at": "2026-12-30 08:38",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 16,
+        "downloads": 0
+      },
+      "heat_score": 6.1,
+      "practical_score": 3.0,
+      "total_score": 4.71
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
+      "discussion_url": "https://news.ycombinator.com/item?id=51109415",
+      "published_at": "2026-12-30 04:25",
+      "summary": "",
+      "metrics": {
+        "points": 29,
+        "comments": 6
+      },
+      "heat_score": 6.0,
+      "practical_score": 3.0,
+      "total_score": 4.65
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "grqs/aclc",
+      "url": "https://huggingface.co/grqs/aclc",
+      "published_at": "2026-12-30 08:46",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 14,
+        "downloads": 0
+      },
+      "heat_score": 5.9,
+      "practical_score": 3.0,
+      "total_score": 4.6
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "vivek008g/cooldown-rl-phase1-ckpts",
+      "url": "https://huggingface.co/vivek008g/cooldown-rl-phase1-ckpts",
+      "published_at": "2026-12-30 08:44",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 13,
+        "downloads": 0
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "MohsinElis/mfft-checkpoints",
+      "url": "https://huggingface.co/MohsinElis/mfft-checkpoints",
+      "published_at": "2026-12-30 08:44",
+      "summary": "pipeline: image-classification",
+      "metrics": {
+        "likes": 13,
+        "downloads": 0
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear",
+      "url": "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear",
+      "published_at": "2026-12-30 08:32",
+      "summary": "pipeline: image-text-to-text",
+      "metrics": {
+        "likes": 8,
+        "downloads": 684
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "mmknnk/star-checkpoints",
+      "url": "https://huggingface.co/mmknnk/star-checkpoints",
+      "published_at": "2026-12-30 08:43",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 12,
+        "downloads": 0
+      },
+      "heat_score": 5.7,
+      "practical_score": 3.0,
+      "total_score": 4.49
+    },
+    {
+      "category": "news",
+      "source": "量子位",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "published_at": "2026-12-29 12:56",
+      "summary": "OpenAI又把编程门槛打下来了！",
+      "metrics": {},
+      "heat_score": 4.8,
+      "practical_score": 4.0,
+      "total_score": 4.44
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51111320",
+      "published_at": "2026-12-30 06:40",
+      "summary": "",
+      "metrics": {
+        "points": 27,
+        "comments": 1
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51111464",
+      "published_at": "2026-12-30 06:54",
+      "summary": "",
+      "metrics": {
+        "points": 22,
+        "comments": 4
       },
       "heat_score": 5.6,
       "practical_score": 3.0,
@@ -779,13 +1038,58 @@
     {
       "category": "model",
       "source": "Hugging Face",
-      "title": "Xylolabs/gemma-4-12B-it-GGUF",
-      "url": "https://huggingface.co/Xylolabs/gemma-4-12B-it-GGUF",
-      "published_at": "2026-12-29 09:09",
-      "summary": "pipeline: text-generation",
+      "title": "Tegnh/Sukkari_500m_ar_en",
+      "url": "https://huggingface.co/Tegnh/Sukkari_500m_ar_en",
+      "published_at": "2026-12-30 08:46",
+      "summary": "pipeline: 未标注",
       "metrics": {
-        "likes": 3,
-        "downloads": 76488
+        "likes": 11,
+        "downloads": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "ood-lab/continual-learning-checkpoints-2",
+      "url": "https://huggingface.co/ood-lab/continual-learning-checkpoints-2",
+      "published_at": "2026-12-30 08:46",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 11,
+        "downloads": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "csukuangfj2/sherpa-onnx-libs",
+      "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-libs",
+      "published_at": "2026-12-30 08:40",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 11,
+        "downloads": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "deep1024/DimReader-4B",
+      "url": "https://huggingface.co/deep1024/DimReader-4B",
+      "published_at": "2026-12-30 08:31",
+      "summary": "pipeline: image-text-to-text",
+      "metrics": {
+        "likes": 5,
+        "downloads": 5652
       },
       "heat_score": 5.6,
       "practical_score": 3.0,
@@ -794,134 +1098,79 @@
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "Why AI labs want to slow down",
-      "url": "https://twitter.com/machinestein/status/2137566095917846733",
-      "discussion_url": "https://news.ycombinator.com/item?id=51088828",
-      "published_at": "2026-12-28 23:12",
+      "title": "Anthropic Is Sorry",
+      "url": "https://twitter.com/AutismCapital/status/2138002516294148484",
+      "discussion_url": "https://news.ycombinator.com/item?id=51109147",
+      "published_at": "2026-12-30 04:06",
       "summary": "",
       "metrics": {
-        "points": 16,
-        "comments": 4
+        "points": 21,
+        "comments": 3
       },
-      "heat_score": 5.3,
+      "heat_score": 5.5,
       "practical_score": 3.0,
-      "total_score": 4.27
+      "total_score": 4.38
     },
     {
       "category": "news",
       "source": "Hacker News",
-      "title": "LLMs compel us to do more and more, faster and faster, less and less well",
-      "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
-      "discussion_url": "https://news.ycombinator.com/item?id=51094140",
-      "published_at": "2026-12-29 04:56",
-      "summary": "",
-      "metrics": {
-        "points": 20,
-        "comments": 1
-      },
-      "heat_score": 5.3,
-      "practical_score": 3.0,
-      "total_score": 4.27
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "The Fault Lines Under the AI Boom",
-      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51084404",
-      "published_at": "2026-12-28 17:15",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51103634",
+      "published_at": "2026-12-29 21:43",
       "summary": "",
       "metrics": {
         "points": 13,
-        "comments": 4
-      },
-      "heat_score": 5.1,
-      "practical_score": 3.0,
-      "total_score": 4.16
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Hazardous Computation: a proposal for a public AI safety framework",
-      "url": "https://safebots.ai/hazardous.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51092466",
-      "published_at": "2026-12-29 03:03",
-      "summary": "",
-      "metrics": {
-        "points": 9,
         "comments": 1
       },
-      "heat_score": 4.3,
+      "heat_score": 4.7,
       "practical_score": 3.9,
-      "total_score": 4.12
+      "total_score": 4.34
     },
     {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "American companies must protect 'open-weight' AI from regulatory capture",
-      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51096430",
-      "published_at": "2026-12-29 07:38",
-      "summary": "",
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Qtensor/MiniCPM5-15B-A2.5B-qtensor-GGUF",
+      "url": "https://huggingface.co/Qtensor/MiniCPM5-15B-A2.5B-qtensor-GGUF",
+      "published_at": "2026-12-30 08:32",
+      "summary": "pipeline: text-generation",
       "metrics": {
-        "points": 14,
-        "comments": 2
+        "likes": 3,
+        "downloads": 5112
       },
-      "heat_score": 4.9,
+      "heat_score": 5.3,
       "practical_score": 3.0,
-      "total_score": 4.04
+      "total_score": 4.27
     },
     {
-      "category": "news",
-      "source": "TechCrunch AI",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "published_at": "2026-12-29 05:27",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "metrics": {},
-      "heat_score": 4.0,
-      "practical_score": 3.9,
-      "total_score": 3.96
-    },
-    {
-      "category": "news",
-      "source": "TechCrunch AI",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "published_at": "2026-12-29 04:33",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "metrics": {},
-      "heat_score": 4.0,
-      "practical_score": 3.9,
-      "total_score": 3.96
-    },
-    {
-      "category": "news",
-      "source": "Hacker News",
-      "title": "Eric Raymond: A plan for defeating Anthropic",
-      "url": "https://twitter.com/esrtweet/status/2136972234971394399",
-      "discussion_url": "https://news.ycombinator.com/item?id=51093021",
-      "published_at": "2026-12-29 03:43",
-      "summary": "",
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Tsotchke-Corporation/Qwen3.8-27B-GeoRefine-TBE",
+      "url": "https://huggingface.co/Tsotchke-Corporation/Qwen3.8-27B-GeoRefine-TBE",
+      "published_at": "2026-12-30 08:32",
+      "summary": "pipeline: image-text-to-text",
       "metrics": {
-        "points": 11,
-        "comments": 0
+        "likes": 5,
+        "downloads": 78
       },
-      "heat_score": 4.4,
+      "heat_score": 5.2,
       "practical_score": 3.0,
-      "total_score": 3.77
+      "total_score": 4.21
     },
     {
-      "category": "news",
-      "source": "TechCrunch AI",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "published_at": "2026-12-29 06:30",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "metrics": {},
-      "heat_score": 4.0,
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "ryo19731101/Futago-4-Carbon",
+      "url": "https://huggingface.co/ryo19731101/Futago-4-Carbon",
+      "published_at": "2026-12-30 08:45",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 5,
+        "downloads": 0
+      },
+      "heat_score": 4.5,
       "practical_score": 3.0,
-      "total_score": 3.55
+      "total_score": 3.83
     }
   ]
 }
