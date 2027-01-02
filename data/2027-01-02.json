@@ -1,0 +1,943 @@
+{
+  "date_beijing": "2027-01-02",
+  "generated_at_beijing": "2027-01-02 08:46",
+  "window_hours": 24,
+  "window_start_beijing": "2027-01-01 08:46",
+  "total": 50,
+  "counts": {
+    "open_source": 14,
+    "news": 19,
+    "model": 17
+  },
+  "source_status": [
+    {
+      "source": "OpenAI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google DeepMind 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hugging Face 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Google AI 官方",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "NVIDIA 官方博客",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "TechCrunch AI",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "The Verge AI",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "source": "Hacker News",
+      "ok": true,
+      "count": 24
+    },
+    {
+      "source": "GitHub",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "source": "Hugging Face",
+      "ok": true,
+      "count": 17
+    }
+  ],
+  "items": [
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "published_at": "2027-01-01 17:25",
+      "summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "developer-tools",
+        "free-ai-api"
+      ],
+      "metrics": {
+        "stars": 376,
+        "forks": 7
+      },
+      "heat_score": 9.2,
+      "practical_score": 5.7,
+      "total_score": 7.62
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "discussion_url": "https://news.ycombinator.com/item?id=51147014",
+      "published_at": "2027-01-01 22:12",
+      "summary": "",
+      "metrics": {
+        "points": 191,
+        "comments": 200
+      },
+      "heat_score": 9.6,
+      "practical_score": 3.9,
+      "total_score": 7.04
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "RodolfoNavarro4251/token-meter",
+      "url": "https://github.com/RodolfoNavarro4251/token-meter",
+      "published_at": "2027-01-01 16:12",
+      "summary": "Zero-dependency CLI tool to estimate LLM token counts and API costs across GPT, Claude, and Gemini before sending prompts.",
+      "language": "Python",
+      "topics": [],
+      "metrics": {
+        "stars": 137,
+        "forks": 0
+      },
+      "heat_score": 7.8,
+      "practical_score": 5.7,
+      "total_score": 6.86
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51147543",
+      "published_at": "2027-01-01 23:04",
+      "summary": "",
+      "metrics": {
+        "points": 428,
+        "comments": 381
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Alissonerdx/MAGI-2-ComfyUI",
+      "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+      "published_at": "2027-01-02 08:34",
+      "summary": "pipeline: text-to-video",
+      "metrics": {
+        "likes": 281,
+        "downloads": 0
+      },
+      "heat_score": 10.0,
+      "practical_score": 3.0,
+      "total_score": 6.85
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "hyp3rclaw/crayon-humans",
+      "url": "https://github.com/hyp3rclaw/crayon-humans",
+      "published_at": "2027-01-01 11:15",
+      "summary": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "animation",
+        "avatar-creator",
+        "blender",
+        "character-creator"
+      ],
+      "metrics": {
+        "stars": 194,
+        "forks": 37
+      },
+      "heat_score": 8.3,
+      "practical_score": 4.8,
+      "total_score": 6.73
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "discussion_url": "https://news.ycombinator.com/item?id=51147905",
+      "published_at": "2027-01-01 23:42",
+      "summary": "",
+      "metrics": {
+        "points": 278,
+        "comments": 173
+      },
+      "heat_score": 9.7,
+      "practical_score": 3.0,
+      "total_score": 6.69
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "wenfengwang/paddock",
+      "url": "https://github.com/wenfengwang/paddock",
+      "published_at": "2027-01-01 09:43",
+      "summary": "#1 open-source platform for building self-improving, always-on agents at scale.",
+      "language": "Go",
+      "topics": [
+        "agent-platform",
+        "agent-sdk",
+        "agents",
+        "ai-agents",
+        "always-on-agents",
+        "claude-code"
+      ],
+      "metrics": {
+        "stars": 161,
+        "forks": 19
+      },
+      "heat_score": 8.0,
+      "practical_score": 4.8,
+      "total_score": 6.56
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51148392",
+      "published_at": "2027-01-02 00:24",
+      "summary": "",
+      "metrics": {
+        "points": 99,
+        "comments": 140
+      },
+      "heat_score": 8.9,
+      "practical_score": 3.0,
+      "total_score": 6.25
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "discussion_url": "https://news.ycombinator.com/item?id=51141318",
+      "published_at": "2027-01-01 09:20",
+      "summary": "",
+      "metrics": {
+        "points": 193,
+        "comments": 49
+      },
+      "heat_score": 8.7,
+      "practical_score": 3.0,
+      "total_score": 6.13
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152038",
+      "published_at": "2027-01-02 04:54",
+      "summary": "",
+      "metrics": {
+        "points": 119,
+        "comments": 25
+      },
+      "heat_score": 8.0,
+      "practical_score": 3.0,
+      "total_score": 5.75
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51141341",
+      "published_at": "2027-01-01 09:22",
+      "summary": "",
+      "metrics": {
+        "points": 68,
+        "comments": 58
+      },
+      "heat_score": 8.0,
+      "practical_score": 3.0,
+      "total_score": 5.75
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Pominis/pominis",
+      "url": "https://github.com/Pominis/pominis",
+      "published_at": "2027-01-01 11:31",
+      "summary": "The open source AI studio for interactive series: write one sentence, make a series people can play, and let viewers decide what happens next.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "branching-narrative",
+        "claude-code",
+        "codex",
+        "interactive-fiction"
+      ],
+      "metrics": {
+        "stars": 67,
+        "forks": 18
+      },
+      "heat_score": 6.8,
+      "practical_score": 3.9,
+      "total_score": 5.5
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "lodestones/kromoss-artist-embeddings",
+      "url": "https://huggingface.co/lodestones/kromoss-artist-embeddings",
+      "published_at": "2027-01-02 08:33",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 42,
+        "downloads": 0
+      },
+      "heat_score": 7.4,
+      "practical_score": 3.0,
+      "total_score": 5.42
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "flyingfishinwater/good_and_small_models",
+      "url": "https://huggingface.co/flyingfishinwater/good_and_small_models",
+      "published_at": "2027-01-02 08:33",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 16,
+        "downloads": 53927
+      },
+      "heat_score": 6.6,
+      "practical_score": 3.9,
+      "total_score": 5.38
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "PestoPost/mcp",
+      "url": "https://github.com/PestoPost/mcp",
+      "published_at": "2027-01-02 08:03",
+      "summary": "Connect your AI assistant to Pestopost: draft, schedule and review social media posts over MCP.",
+      "language": "",
+      "topics": [
+        "gemini-cli-extension",
+        "mcp",
+        "mcp-server",
+        "social-media"
+      ],
+      "metrics": {
+        "stars": 49,
+        "forks": 12
+      },
+      "heat_score": 6.4,
+      "practical_score": 3.9,
+      "total_score": 5.28
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "SyedMuzamilM/marrow",
+      "url": "https://github.com/SyedMuzamilM/marrow",
+      "published_at": "2027-01-01 12:16",
+      "summary": "Low-memory, GPU-accelerated machine learning & deep learning framework in Blood 0.0.30 (Metal, CUDA, Accelerate AMX, Pure SIMD)",
+      "language": "C",
+      "topics": [],
+      "metrics": {
+        "stars": 50,
+        "forks": 4
+      },
+      "heat_score": 6.4,
+      "practical_score": 3.9,
+      "total_score": 5.28
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "wellmade-play/kimi-jailbreak-proxy",
+      "url": "https://github.com/wellmade-play/kimi-jailbreak-proxy",
+      "published_at": "2027-01-01 17:59",
+      "summary": " Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+      "language": "Python",
+      "topics": [
+        "jailbreak",
+        "kimi",
+        "kimi-api",
+        "kimi-k3",
+        "llm",
+        "llm-tools"
+      ],
+      "metrics": {
+        "stars": 47,
+        "forks": 9
+      },
+      "heat_score": 6.3,
+      "practical_score": 3.9,
+      "total_score": 5.22
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "discussion_url": "https://news.ycombinator.com/item?id=51149095",
+      "published_at": "2027-01-02 01:20",
+      "summary": "",
+      "metrics": {
+        "points": 59,
+        "comments": 12
+      },
+      "heat_score": 7.0,
+      "practical_score": 3.0,
+      "total_score": 5.2
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "dososo/blcaptain-book-pages",
+      "url": "https://github.com/dososo/blcaptain-book-pages",
+      "published_at": "2027-01-01 15:44",
+      "summary": "书页图文 · 把一篇文章排成像书刊内页的多页图片，16 套版式，直接发 X 和小红书。适用于 Claude Code / Codex 的 Agent Skill。Turn articles into book-style page images.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "article-to-image",
+        "blcaptain",
+        "chinese",
+        "claude-code",
+        "claude-skills"
+      ],
+      "metrics": {
+        "stars": 44,
+        "forks": 14
+      },
+      "heat_score": 6.2,
+      "practical_score": 3.9,
+      "total_score": 5.17
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "botdevhq/mlx-serve-releases",
+      "url": "https://huggingface.co/botdevhq/mlx-serve-releases",
+      "published_at": "2027-01-02 08:43",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 17,
+        "downloads": 0
+      },
+      "heat_score": 6.2,
+      "practical_score": 3.9,
+      "total_score": 5.17
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "2080online/pixel-engine",
+      "url": "https://github.com/2080online/pixel-engine",
+      "published_at": "2027-01-01 21:15",
+      "summary": "Let AI agents draw real pixel art. Your agent writes short scripts, sees the result and fixes it. Saves PNG and layered .ase files. Works over MCP or the command line.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "aseprite",
+        "cli",
+        "game-assets",
+        "gamedev",
+        "mcp"
+      ],
+      "metrics": {
+        "stars": 20,
+        "forks": 4
+      },
+      "heat_score": 5.2,
+      "practical_score": 4.8,
+      "total_score": 5.02
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "CrowdGPT/Crowd-v1.7",
+      "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
+      "published_at": "2027-01-02 08:46",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 16,
+        "downloads": 28570
+      },
+      "heat_score": 6.6,
+      "practical_score": 3.0,
+      "total_score": 4.98
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "azakhary/unmotor",
+      "url": "https://github.com/azakhary/unmotor",
+      "published_at": "2027-01-01 19:33",
+      "summary": "The game dev stack for the engineless era. Open tools, guides for coding agents and a playable Three.js + PixiJS example.",
+      "language": "JavaScript",
+      "topics": [],
+      "metrics": {
+        "stars": 19,
+        "forks": 1
+      },
+      "heat_score": 5.1,
+      "practical_score": 4.8,
+      "total_score": 4.96
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "DatPySci/MyModels",
+      "url": "https://huggingface.co/DatPySci/MyModels",
+      "published_at": "2027-01-02 08:39",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 13,
+        "downloads": 0
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.9,
+      "total_score": 4.95
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "discussion_url": "https://news.ycombinator.com/item?id=51143717",
+      "published_at": "2027-01-01 14:52",
+      "summary": "",
+      "metrics": {
+        "points": 43,
+        "comments": 7
+      },
+      "heat_score": 6.5,
+      "practical_score": 3.0,
+      "total_score": 4.93
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Arko007/Zenyx-Sangam-Base",
+      "url": "https://huggingface.co/Arko007/Zenyx-Sangam-Base",
+      "published_at": "2027-01-02 08:38",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 21,
+        "downloads": 0
+      },
+      "heat_score": 6.5,
+      "practical_score": 3.0,
+      "total_score": 4.93
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "atrafate/romy-vocoder-run3",
+      "url": "https://huggingface.co/atrafate/romy-vocoder-run3",
+      "published_at": "2027-01-02 08:32",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 17,
+        "downloads": 0
+      },
+      "heat_score": 6.2,
+      "practical_score": 3.0,
+      "total_score": 4.76
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "icarus112/kaufman-runs",
+      "url": "https://huggingface.co/icarus112/kaufman-runs",
+      "published_at": "2027-01-02 08:42",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 16,
+        "downloads": 0
+      },
+      "heat_score": 6.1,
+      "practical_score": 3.0,
+      "total_score": 4.71
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "grqs/aclc",
+      "url": "https://huggingface.co/grqs/aclc",
+      "published_at": "2027-01-02 08:33",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 14,
+        "downloads": 0
+      },
+      "heat_score": 5.9,
+      "practical_score": 3.0,
+      "total_score": 4.6
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "HardGravy2/Minimax_H3_FLF_HardGravy_6_Step_Turbo_Merge",
+      "url": "https://huggingface.co/HardGravy2/Minimax_H3_FLF_HardGravy_6_Step_Turbo_Merge",
+      "published_at": "2027-01-02 08:26",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 14,
+        "downloads": 0
+      },
+      "heat_score": 5.9,
+      "practical_score": 3.0,
+      "total_score": 4.6
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "MohsinElis/mfft-checkpoints",
+      "url": "https://huggingface.co/MohsinElis/mfft-checkpoints",
+      "published_at": "2027-01-02 08:43",
+      "summary": "pipeline: image-classification",
+      "metrics": {
+        "likes": 13,
+        "downloads": 0
+      },
+      "heat_score": 5.8,
+      "practical_score": 3.0,
+      "total_score": 4.54
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "TheDudeCommits/Pulse",
+      "url": "https://github.com/TheDudeCommits/Pulse",
+      "published_at": "2027-01-01 22:51",
+      "summary": "A custom frontend for T3 Code: all your agents in one live list, with a face for every account. Laid over the official app, which is never changed.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "frontend",
+        "t3code",
+        "typescript"
+      ],
+      "metrics": {
+        "stars": 18,
+        "forks": 1
+      },
+      "heat_score": 5.0,
+      "practical_score": 3.9,
+      "total_score": 4.5
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "ChannelDamselInertia/Airdrop-Sniper-Bot-2027",
+      "url": "https://github.com/ChannelDamselInertia/Airdrop-Sniper-Bot-2027",
+      "published_at": "2027-01-02 02:32",
+      "summary": "Web3 drop hunter desktop app for EVM, SVM and 14+ chains — discovers retroactive drops and quests, scores wallet eligibility, runs multi-step farming scenarios with anti-sybil protection and an encrypted wallet vault. Rust + Tauri, Windows x64.",
+      "language": "Rust",
+      "topics": [
+        "airdrop",
+        "arbitrum",
+        "automation",
+        "base",
+        "blockchain",
+        "crypto"
+      ],
+      "metrics": {
+        "stars": 30,
+        "forks": 11
+      },
+      "heat_score": 5.7,
+      "practical_score": 3.0,
+      "total_score": 4.49
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "discussion_url": "https://news.ycombinator.com/item?id=51141363",
+      "published_at": "2027-01-01 09:24",
+      "summary": "",
+      "metrics": {
+        "points": 17,
+        "comments": 0
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.9,
+      "total_score": 4.45
+    },
+    {
+      "category": "open_source",
+      "source": "GitHub",
+      "title": "Tai-Jing/topconf-paper-figure",
+      "url": "https://github.com/Tai-Jing/topconf-paper-figure",
+      "published_at": "2027-01-01 20:20",
+      "summary": "Agent Skill for zero-AI-look, print-scale-exact, pure-vector architecture diagrams (SVG -> lossless PDF) for ICML/NeurIPS/CVPR/ICLR/ACL papers.",
+      "language": "Python",
+      "topics": [
+        "academic-figures",
+        "agent-skill",
+        "claude-code",
+        "latex",
+        "machine-learning",
+        "research-tools"
+      ],
+      "metrics": {
+        "stars": 16,
+        "forks": 0
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.9,
+      "total_score": 4.45
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Anthropic CTO on recent privacy incidents: \"We didn't meet that bar\"",
+      "url": "https://twitter.com/anthropicai/status/2138823724597948788",
+      "discussion_url": "https://news.ycombinator.com/item?id=51141938",
+      "published_at": "2027-01-01 10:25",
+      "summary": "",
+      "metrics": {
+        "points": 19,
+        "comments": 6
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "atrafate/romy-engine-v2-data",
+      "url": "https://huggingface.co/atrafate/romy-engine-v2-data",
+      "published_at": "2027-01-02 08:42",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 11,
+        "downloads": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Tegnh/Sukkari_500m_ar_en",
+      "url": "https://huggingface.co/Tegnh/Sukkari_500m_ar_en",
+      "published_at": "2027-01-02 08:33",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 11,
+        "downloads": 0
+      },
+      "heat_score": 5.6,
+      "practical_score": 3.0,
+      "total_score": 4.43
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Delysidz/gemma-4-12b-it-companion-Q4_K_M",
+      "url": "https://huggingface.co/Delysidz/gemma-4-12b-it-companion-Q4_K_M",
+      "published_at": "2027-01-02 08:30",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 4,
+        "downloads": 7732
+      },
+      "heat_score": 5.5,
+      "practical_score": 3.0,
+      "total_score": 4.38
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "url": "https://github.com/rubberduckmaths/octonary-cubic",
+      "discussion_url": "https://news.ycombinator.com/item?id=51141439",
+      "published_at": "2027-01-01 09:32",
+      "summary": "",
+      "metrics": {
+        "points": 13,
+        "comments": 1
+      },
+      "heat_score": 4.7,
+      "practical_score": 3.9,
+      "total_score": 4.34
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "How bad a disaster will it take to slow down AI development?",
+      "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
+      "discussion_url": "https://news.ycombinator.com/item?id=51145591",
+      "published_at": "2027-01-01 19:34",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 10
+      },
+      "heat_score": 5.4,
+      "practical_score": 3.0,
+      "total_score": 4.32
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Grok 5 has more horrendous terms than Anthropic",
+      "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152869",
+      "published_at": "2027-01-02 06:10",
+      "summary": "",
+      "metrics": {
+        "points": 20,
+        "comments": 2
+      },
+      "heat_score": 5.4,
+      "practical_score": 3.0,
+      "total_score": 4.32
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "wuff-mann/MANN-GPT",
+      "url": "https://huggingface.co/wuff-mann/MANN-GPT",
+      "published_at": "2027-01-02 08:45",
+      "summary": "pipeline: text-generation",
+      "metrics": {
+        "likes": 9,
+        "downloads": 0
+      },
+      "heat_score": 5.3,
+      "practical_score": 3.0,
+      "total_score": 4.27
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "url": "https://porkbun.com/tld/web",
+      "discussion_url": "https://news.ycombinator.com/item?id=51153249",
+      "published_at": "2027-01-02 06:43",
+      "summary": "",
+      "metrics": {
+        "points": 12,
+        "comments": 5
+      },
+      "heat_score": 5.1,
+      "practical_score": 3.0,
+      "total_score": 4.16
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "False god: Christian music charts are dominated by AI music",
+      "url": "https://theweek.com/culture-life/music/false-god-christian-music-charts-are-dominated-by-ai-music",
+      "discussion_url": "https://news.ycombinator.com/item?id=51150300",
+      "published_at": "2027-01-02 02:41",
+      "summary": "",
+      "metrics": {
+        "points": 12,
+        "comments": 5
+      },
+      "heat_score": 5.1,
+      "practical_score": 3.0,
+      "total_score": 4.16
+    },
+    {
+      "category": "model",
+      "source": "Hugging Face",
+      "title": "Mamad8/MAGI-2-sound-lora",
+      "url": "https://huggingface.co/Mamad8/MAGI-2-sound-lora",
+      "published_at": "2027-01-02 08:36",
+      "summary": "pipeline: 未标注",
+      "metrics": {
+        "likes": 7,
+        "downloads": 0
+      },
+      "heat_score": 5.0,
+      "practical_score": 3.0,
+      "total_score": 4.1
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "Bing AI is saying I am a convicted pedo but I am not, what can I do about it?",
+      "url": "https://forbetterscience.com/2024/05/29/who-are-you-matthew-stephenson/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51146142",
+      "published_at": "2027-01-01 20:40",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 5
+      },
+      "heat_score": 4.9,
+      "practical_score": 3.0,
+      "total_score": 4.04
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "A modest proposal: Leave the AI out of email",
+      "url": "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152371",
+      "published_at": "2027-01-02 05:21",
+      "summary": "",
+      "metrics": {
+        "points": 11,
+        "comments": 1
+      },
+      "heat_score": 4.5,
+      "practical_score": 3.0,
+      "total_score": 3.83
+    },
+    {
+      "category": "news",
+      "source": "Hacker News",
+      "title": "OpenAI claims to have disproved weak and strong cosmic censorship",
+      "url": "https://github.com/openai/math/tree/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026",
+      "discussion_url": "https://news.ycombinator.com/item?id=51145603",
+      "published_at": "2027-01-01 19:35",
+      "summary": "",
+      "metrics": {
+        "points": 9,
+        "comments": 1
+      },
+      "heat_score": 4.3,
+      "practical_score": 3.0,
+      "total_score": 3.72
+    }
+  ]
+}
